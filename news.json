@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://andina.pe/agencia/noticia-comando-unificado-golpea-logistica-mineria-ilegal-mas-s-56-millones-1101853.aspx",
+    "title": "Comando Unificado golpea logística de minería ilegal por más de S/ 5.6 millones",
+    "snippet": "Un golpe valorizado en más de S/ 5.6 millones contra la logística de la minería ilegal asestó la Policía Nacional del Perú (PNP) mediante dos megaoperativos ejecutados en los departamentos de Cajamarca y Madre de Dios, c...",
+    "date": "2026-11-29T04:02:01",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-comando-unificado-golpea-logistica-mineria-ilegal-mas-s-56-millones-1101853.aspx",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=469119",
+    "title": "OOCL Chancay inicia embarque de cerezas en San Antonio Terminal Internacional tras paso por DP World",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario La nave OOCL Chancay se trasladó a San Antonio Terminal Internacional (STI) tras un paso por\nLa entrada OOCL Chancay inicia embarque de cerezas en San Antonio Terminal Inter...",
+    "date": "2026-11-29T02:23:52",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/oocl-chancay-inicia-embarque-de-cerezas-en-san-antonio-terminal-internacional-tras-paso-por-dp-world/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
+    "title": "A pivotal election for Hong Kong’s future",
+    "snippet": "On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s po...",
+    "date": "2026-11-29T01:30:08",
+    "source": "SCMP CHINA",
+    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx",
+    "title": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
+    "snippet": "Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua ha alcanzado hasta un metro y me...",
+    "date": "2026-11-29T00:53:31",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+    "title": "Are Intel Arc GPUs still worth buying in 2026?",
+    "snippet": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties....",
+    "date": "2026-11-29T00:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://andina.pe/agencia/noticia-yangooptimizacion-tiempo-y-seguridad-son-preferencias-usuarios-apps-movilidad-1101828.aspx",
+    "title": "Yango:optimización de tiempo y seguridad son preferencias de usuarios de apps de movilidad",
+    "snippet": "La seguridad y la optimización del tiempo son dos de los principales factores que influyen en el consumo de aplicaciones de movilidad en el Perú o taxi por aplicativo, en un contexto en el que el tráfico vehicular afecta...",
+    "date": "2026-11-29T00:00:00",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-yangooptimizacion-tiempo-y-seguridad-son-preferencias-usuarios-apps-movilidad-1101828.aspx",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+    "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
+    "snippet": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out....",
+    "date": "2026-11-29T00:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
+    "title": "Your iPhone's camera can do a lot more than take pictures",
+    "snippet": "The iPhone camera app has some surprisingly handy tricks that go beyond taking pictures. Here are a few lesser-known capabilities worth knowing about....",
+    "date": "2026-11-28T23:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://andina.pe/agencia/noticia-investigadores-del-iiap-avanzan-descripcion-nueva-especie-rana-el-rio-putumayo-1101801.aspx",
     "title": "Investigadores del IIAP avanzan en descripción de nueva especie de rana en el río Putumayo",
     "snippet": "Una investigación científica sobre los efectos del cambio climático en la fisiología de anfibios y reptiles, desarrollada entre el Instituto de Investigaciones de la Amazonía Peruana (IIAP) y el Instituto Nacional de Pes...",
@@ -60,6 +132,15 @@
     "date": "2026-11-28T21:20:56",
     "source": "ANDINA",
     "url": "https://andina.pe/agencia/noticia-mef-autoriza-creditos-suplementarios-y-transferencias-mas-s-1154-millones-1101830.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1044073",
+    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "snippet": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you ne...",
+    "date": "2026-11-28T21:15:00",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
     "category": "MERCADO"
   },
   {
@@ -1266,87 +1347,6 @@
     "date": "2026-11-27T15:20:00",
     "source": "XATAKA",
     "url": "https://www.xataka.com/espacio/playas-mexicanas-se-estan-llenando-escombros-spacex-claudia-sheinbaum-ha-solicitado-reunion-estados-unidos-para-solucionarlo",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1039978",
-    "title": "Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday",
-    "snippet": "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon, Best Buy, and Walmart. They originally sold for ...",
-    "date": "2026-11-27T15:15:28",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=104682",
-    "title": "Precio del dólar en Perú hoy, 27 de noviembre de 2026",
-    "snippet": "De acuerdo con la Superintendencia Nacional de Aduanas y de Administración Tributaria (Sunat), el tipo de cambio oficial de este viernes 27 de noviembre a las 9:54 a. m. se sitúa en S/3.470 para la compra y S/3.484 para ...",
-    "date": "2026-11-27T15:00:32",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/precio-del-dolar-en-peru-hoy-27-de-noviembre-de-2026/",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/medicina-y-salud/tirar-tostada-poco-quemada-miedo-al-cancer-gesto-muy-comun-evidencia-dice-que-puedes-dejar-hacerlo",
-    "title": "Tirar una tostada un poco quemada por miedo al cáncer es un gesto muy común. La evidencia dice que puedes dejar de hacerlo",
-    "snippet": "Hay muchos mensajes en torno a la alimentación que hemos ido escuchando a lo largo de los años, como por ejemplo que comer algo que está un poco quemado puede provocar cáncer. Esto ha hecho que, por ejemplo, cuando tomam...",
-    "date": "2026-11-27T15:00:25",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/medicina-y-salud/tirar-tostada-poco-quemada-miedo-al-cancer-gesto-muy-comun-evidencia-dice-que-puedes-dejar-hacerlo",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.cnet.com/rss/news/5229396",
-    "title": "Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100",
-    "snippet": "From everyday commuter e-bikes to high-performance scooters and beginner-friendly electric unicycles, here are some of the best Black Friday deals on rides I’ve tested or currently have in-house for review....",
-    "date": "2026-11-27T15:00:00",
-    "source": "CNET",
-    "url": "https://www.cnet.com/tech/best-black-friday-e-bike-and-electric-scooter-deals-save-up-to-1100/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/teles-grandes-oled-incluso-micro-rgb-mejores-ofertas-televisores-este-black-friday",
-    "title": "Teles grandes, OLED o incluso Micro RGB: las mejores ofertas en televisores de este Black Friday",
-    "snippet": "El pasado verano, antes del Mundial de fútbol, se abrió una ventana genial para renovar televisor. Si no la aprovechaste, tienes otra y posiblemente la última del año ahora que estamos en Black Friday. Ya no es solo que ...",
-    "date": "2026-11-27T14:46:25",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/teles-grandes-oled-incluso-micro-rgb-mejores-ofertas-televisores-este-black-friday",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/mejores-chollos-tecnologia-black-friday-aliexpress-hoy-27-noviembre",
-    "title": "Los mejores chollos en tecnología en el Black Friday de AliExpress hoy, 27 de noviembre",
-    "snippet": "El Black Friday es el gran protagonista hoy (e incluso estamos ofreciéndote en este directo los mejores chollos del momento). Tiendas como AliExpress tienen dispositivos tecnológicos rebajados con buenos descuentos y est...",
-    "date": "2026-11-27T14:30:30",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/mejores-chollos-tecnologia-black-friday-aliexpress-hoy-27-noviembre",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=468850",
-    "title": "Puerto de Montreal cierra temporada de cruceros con 38 atraques",
-    "snippet": "Por Redacción PortalCruceros @PortalCruceros Durante la temporada de cruceros del Puerto de Montreal, del 24 de abril al 31 de\nLa entrada Puerto de Montreal cierra temporada de cruceros con 38 atraques se publicó primero...",
-    "date": "2026-11-27T14:30:28",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/puerto-de-montreal-cierra-temporada-de-cruceros-con-38-atraques/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/internxt-nube-europea-que-garantiza-cifrado-conocimiento-cero-ahora-cuesta-90-su-black-friday",
-    "title": "Internxt es la nube europea que garantiza el cifrado de conocimiento cero, y ahora cuesta un 90% menos en su Black Friday",
-    "snippet": "En un mundo donde las suscripciones se han vuelto el pan de cada día, hay algunas que merecen la pena y otras que podríamos considerar como \"gastos hormiga\". Sin duda alguna, tener un buen sistema de almacenamiento en la...",
-    "date": "2026-11-27T14:11:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/internxt-nube-europea-que-garantiza-cifrado-conocimiento-cero-ahora-cuesta-90-su-black-friday",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/opinion/no-pais-para-centros-datos",
-    "title": "No es país para centros de datos",
-    "snippet": "En un raro momento de pausa propositiva, Santiago Abascal tomó las riendas del debate entre los cuatro principales candidatos a la Presidencia del Gobierno y mencionó dos palabras: \"inteligencia artificial\". Lo hizo con ...",
-    "date": "2026-11-27T14:02:21",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/opinion/no-pais-para-centros-datos",
     "category": "TRIBUTARIO"
   }
 ]
