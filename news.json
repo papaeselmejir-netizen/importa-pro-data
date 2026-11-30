@@ -1,5 +1,131 @@
 [
   {
+    "id": "https://andina.pe/agencia/noticia-ministro-defensa-ejercito-peruano-tiene-capacidad-respuesta-ante-lluvias-1101936.aspx",
+    "title": "Ministro de Defensa: Ejercito peruano tiene capacidad de respuesta ante lluvias",
+    "snippet": "El ministro de Defensa, Rafael Belaunde, sostuvo que hay capacidad de respuesta para hacer frente a los efectos de las lluvias por parte de su sector. Señaló que el Ejército tiene operarios y la tropa está preparada para...",
+    "date": "2026-11-30T03:03:32",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-ministro-defensa-ejercito-peruano-tiene-capacidad-respuesta-ante-lluvias-1101936.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.cnet.com/rss/news/5223851",
+    "title": "Samsung Galaxy S27: Plus, Pro and Ultra? Here’s Everything We Know So Far",
+    "snippet": "The Samsung Galaxy S27 series is expected to launch next year, and it might include an all-new model. Here’s everything we know about the upcoming Galaxy flagships so far....",
+    "date": "2026-11-30T01:00:00",
+    "source": "CNET",
+    "url": "https://www.cnet.com/tech/mobile/samsung-galaxy-s27-plus-pro-and-ultra-heres-everything-we-know-so-far/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing/",
+    "title": "What the little speedometer icon means on your Samsung Galaxy",
+    "snippet": "The small speedometer icon on your Galaxy means Enhanced Processing is on. Here's what it means....",
+    "date": "2026-11-30T01:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2327188/common-issues-smart-home-hub/",
+    "title": "6 common issues with smart home hubs",
+    "snippet": "Smart hubs can be helpful if your internet connection is sketchy, but they're not without their flaws. Here are some common issues....",
+    "date": "2026-11-30T00:45:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2327188/common-issues-smart-home-hub/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature/",
+    "title": "How to use Safari's Distraction Control feature to get rid of annoying pop-ups and ads",
+    "snippet": "Safari's Distraction Control can clean up cluttered web pages on iPhone, iPad and Mac, but it has some big limits. Here's what to know before you try it....",
+    "date": "2026-11-30T00:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo#0",
+    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+    "snippet": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found....",
+    "date": "2026-11-30T00:02:13",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko#0",
+    "title": "What's a tax code? And why you should check yours",
+    "snippet": "Millions of people will receive their tax code digitally rather than through the post from February....",
+    "date": "2026-11-30T00:01:31",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=469141",
+    "title": "Venezuela: Puerto de El Guamache abre nueva ruta de exportación hacia Colombia",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de El Guamache, en Venezuela, abrió una nueva ruta de exportación hacia Colombia, tras\nLa entrada Venezuela: Puerto de El Guamache abre nueva ruta de exportación h...",
+    "date": "2026-11-30T00:00:21",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/venezuela-puerto-de-el-guamache-abre-nueva-ruta-de-exportacion-hacia-colombia/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3192846",
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "snippet": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor....",
+    "date": "2026-11-30T00:00:00",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
+    "title": "How to clean your Xbox Series X without damaging it",
+    "snippet": "Dust can hurt your Xbox Series X, but so can cleaning it the wrong way. Here's how to keep your console in top shape without taking any big risks....",
+    "date": "2026-11-30T00:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=469165",
+    "title": "España: Continúa remolque de siniestrado buque Med Emre hacia Puerto de Cartagena",
+    "snippet": "Por Redacción PortalPortuario / Agencia Europa Press @PortalPortuario El Ministerio de Transportes de España informó que el siniestrado buque MED\nLa entrada España: Continúa remolque de siniestrado buque Med Emre hacia P...",
+    "date": "2026-11-29T23:00:21",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/espana-continua-remolque-de-siniestrado-buque-med-emre-hacia-puerto-de-cartagena/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://andina.pe/agencia/noticia-sector-privado-puede-contribuir-a-cerrar-brechas-educacion-y-empleo-juvenil-regiones-1101872.aspx",
+    "title": "Sector privado puede contribuir a cerrar brechas en educación y empleo juvenil en regiones",
+    "snippet": "La colaboración entre el sector privado y el Estado es fundamental para cerrar brechas estructurales en educación, salud y empleo juvenil, especialmente en las regiones del país, sostuvo Verónica Sifuentes, gerente gener...",
+    "date": "2026-11-29T23:00:00",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-sector-privado-puede-contribuir-a-cerrar-brechas-educacion-y-empleo-juvenil-regiones-1101872.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+    "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
+    "snippet": "Amazon doesn't make it easy to know which Fire TV Stick is best for you....",
+    "date": "2026-11-29T23:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+    "title": "Why does the iPhone Duo have two battery health values in Settings?",
+    "snippet": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention....",
+    "date": "2026-11-29T22:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://andina.pe/agencia/noticia-universitario-empato-huancayo-y-definira-su-pase-a-final-el-monumental-1101914.aspx",
     "title": "Universitario empató con Huancayo y definirá su pase a la final en el Monumental",
     "snippet": "Universitario hizo su negocio este domingo al empatar a cero goles con Sport Huancayo en la primera semifinal de la Liga 1 disputada en la Ciudad Incontrastable, donde hubo tres expulsados. El partido de vuelta se jugará...",
@@ -1222,131 +1348,5 @@
     "source": "XATAKA",
     "url": "https://www.xataka.com/seleccion/liquidacion-outlet-online-corte-ingles-despues-black-friday-chollos-ipad-moviles-samsung",
     "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/energia/a-cuantos-grados-calienta-europa-su-casa-mapa-que-explica-que-calor-no-siempre-derroche",
-    "title": "A cuántos grados calienta Europa su casa: el mapa que explica por qué más calor no siempre es derroche",
-    "snippet": "Oficialmente no es invierno, pero a juzgar por el rasca que hace cuando sales a la calle, quién lo diría: estamos ante la primera masa de aire polar de la temporada y, si habías demorado la puesta en marcha de tu calefac...",
-    "date": "2026-11-28T09:00:23",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/energia/a-cuantos-grados-calienta-europa-su-casa-mapa-que-explica-que-calor-no-siempre-derroche",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
-    "title": "Ciberataque a SAP, la mayor empresa de software de Europa: el verdadero peligro está en el código",
-    "snippet": "El software de SAP no es tan conocido ni tan utilizado como Outlook, pero sus aplicaciones mueven la contabilidad de media Europa. Pues bien, la empresa alemana ha confirmado que \"había detectado actividad sospechosa\", t...",
-    "date": "2026-11-28T08:55:15",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/aceite-oliva-ceuta-melilla-marruecos-esta-levantando-115-000-razones-para-meterle-su-gol-historico-a-espana",
-    "title": "Ni el aceite de oliva, ni Ceuta, ni Melilla: Marruecos está levantando 115.000 razones para meterle su gol más histórico a España",
-    "snippet": "Cuando España consiguió organizar el Mundial de fútbol de 2030 junto a Portugal y Marruecos, pocos dudaban de dónde se disputaría el partido más importante del torneo. Sin embargo, lo que parecía una cuestión de trámite ...",
-    "date": "2026-11-28T08:00:22",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/aceite-oliva-ceuta-melilla-marruecos-esta-levantando-115-000-razones-para-meterle-su-gol-historico-a-espana",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/piden-retomar-plan-para-devolver-lince-boreal-a-pirineos-problema-buena-idea-reintroducir-esta-especie",
-    "title": "Piden retomar el plan para devolver el lince boreal a los Pirineos. El problema es si es buena idea reintroducir esta especie",
-    "snippet": "Es uno de nuestros relatos heroicos: en 2002 quedaban menos de cien linces ibéricos en libertad y el verano pasado el censo ibérico ya iba por 2.663 ejemplares, con 542 hembras reproductoras y 952 crías. Esta es una de l...",
-    "date": "2026-11-28T07:00:28",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/piden-retomar-plan-para-devolver-lince-boreal-a-pirineos-problema-buena-idea-reintroducir-esta-especie",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/perdona-tienes-minuto-trucos-psicologicos-captador-ongs-que-te-asalta-a-salida-metro",
-    "title": "\"Perdona, ¿tienes un minuto?\": los trucos psicológicos del captador de ONG que te asalta a la salida del metro",
-    "snippet": "\"Perdona, ¿tienes un minuto?\". Están ahí, acechando. Rodeando las salidas del metro o patrullando por las calles comerciales del centro de la ciudad. Es curioso: hace unos años eran algo rarísimo, pero ahora los captador...",
-    "date": "2026-11-28T06:00:22",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/perdona-tienes-minuto-trucos-psicologicos-captador-ongs-que-te-asalta-a-salida-metro",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/energia/china-completa-pruebas-expansor-600-mw-pieza-clave-para-almacenar-electricidad-aire-comprimido",
-    "title": "China completa las pruebas de un expansor de 600 MW, una pieza clave para almacenar electricidad con aire comprimido",
-    "snippet": "¿Y si pudiésemos aprovechar el excedente de electricidad que a veces sobra de los paneles solares y aerogeneradores para comprimir aire y liberarlo después para mover una turbina y generar de nuevo energía cuando sea nec...",
-    "date": "2026-11-28T06:00:22",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/energia/china-completa-pruebas-expansor-600-mw-pieza-clave-para-almacenar-electricidad-aire-comprimido",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-28-noviembre",
-    "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 28 de noviembre",
-    "snippet": "Una semana más entra en vigor el operativo del Hoy No Circula sabatino, la estrategia ambiental con la que la Secretaría de Medio Ambiente de la Ciudad de México (SEDEMA) regula el tránsito de determinados automóviles pa...",
-    "date": "2026-11-28T04:00:27",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-28-noviembre",
-    "category": "LEGAL"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1044771",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "snippet": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage startin...",
-    "date": "2026-11-28T03:30:00",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=468972",
-    "title": "Irlanda: BAM liderará proyecto de ampliación y modernización del Puerto de Rosslare Europort",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario BAM fue designada por Iarnród Éireann como contratista principal para el proyecto de ampliación y modernización\nLa entrada Irlanda: BAM liderará proyecto de ampliación y mod...",
-    "date": "2026-11-28T02:59:16",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/irlanda-bam-liderara-proyecto-de-ampliacion-y-modernizacion-del-puerto-de-rosslare-europort/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=469088",
-    "title": "Navieras prevén cancelar 47 viajes en principales rutas este-oeste hasta principios de enero de 2027",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario Las compañías navieras de transporte de contenedores prevén cancelar 47 de los 725 viajes programados en\nLa entrada Navieras prevén cancelar 47 viajes en principales rutas e...",
-    "date": "2026-11-28T02:47:23",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/navieras-preven-cancelar-47-viajes-en-principales-rutas-este-oeste-hasta-principios-de-enero-de-2027/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=469086",
-    "title": "Fletes marítimos de contenedores acumulan cinco semanas consecutivas a la baja y se sitúan en USD 4.032",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Índice Mundial de Contenedores (World Container Index o WCI), elaborado por la consultora británica Drewry,\nLa entrada Fletes marítimos de contenedores acumulan cinco sem...",
-    "date": "2026-11-28T02:36:41",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/fletes-maritimos-de-contenedores-acumulan-cinco-semanas-consecutivas-a-la-baja-y-se-situan-en-usd-4-032/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=469083",
-    "title": "Perú y Bolivia buscan fortalecer integración logística y portuaria con foco en corredores bioceánicos",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario Los presidentes de Perú y Bolivia, Keiko Fujimori y Rodrigo Paz, respectivamente, plantearon fortalecer la integración\nLa entrada Perú y Bolivia buscan fortalecer integració...",
-    "date": "2026-11-28T02:33:25",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/peru-y-bolivia-buscan-fortalecer-integracion-logistica-y-portuaria-con-foco-en-corredores-bioceanicos/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://andina.pe/agencia/noticia-presidenta-fujimori-anuncia-bonos-para-familias-damnificadas-lluvias-piura-1101759.aspx",
-    "title": "Presidenta Fujimori anuncia bonos para familias damnificadas por lluvias en Piura",
-    "snippet": "La presidenta de la república, Keiko Fujimori, anunció hoy la entrega de bonos para las familias damnificadas por las fuertes lluvias ocasionadas por el fenómeno El Niño en Piura....",
-    "date": "2026-11-28T02:17:03",
-    "source": "ANDINA",
-    "url": "https://andina.pe/agencia/noticia-presidenta-fujimori-anuncia-bonos-para-familias-damnificadas-lluvias-piura-1101759.aspx",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=468953",
-    "title": "Autoridad Portuaria analiza en reunión avances y perspectivas del Puerto de Santana",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario La Companhia Docas de Santana (CDSA) celebró la última reunión del Consejo de Autoridades Portuarias (CAP)\nLa entrada Autoridad Portuaria analiza en reunión avances y perspe...",
-    "date": "2026-11-28T02:00:06",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/autoridad-portuaria-analiza-en-reunion-avances-y-perspectivas-del-puerto-de-santana/",
-    "category": "LOGÍSTICA"
   }
 ]
