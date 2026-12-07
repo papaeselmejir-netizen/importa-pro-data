@@ -1,5 +1,122 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#0",
+    "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+    "snippet": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day....",
+    "date": "2026-12-07T02:50:03",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051105",
+    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "snippet": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n...",
+    "date": "2026-12-07T01:05:21",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470310",
+    "title": "Delegación de Autoridad Portuaria de Tokio visita Puerto de Algeciras",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario Una visita realizó al Puerto de Algeciras una delegación de la Autoridad Portuaria de Tokio, encabezada\nLa entrada Delegación de Autoridad Portuaria de Tokio visita Puerto d...",
+    "date": "2026-12-07T01:00:51",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/delegacion-de-autoridad-portuaria-de-tokio-visita-puerto-de-algeciras/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+    "title": "The one PC part you should never buy used or refurbished",
+    "snippet": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device....",
+    "date": "2026-12-07T00:45:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+    "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+    "snippet": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up....",
+    "date": "2026-12-07T00:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#0",
+    "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "snippet": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts....",
+    "date": "2026-12-07T00:28:13",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470532",
+    "title": "España: Puerto de Bilbao inaugura remodelación de su Puesto de Control Fronterizo",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Bilbao (España) inauguró la remodelación de su Puesto de Control Fronterizo. El objetivo\nLa entrada España: Puerto de Bilbao inaugura remodelación de su Puesto ...",
+    "date": "2026-12-07T00:00:29",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/espana-puerto-de-bilbao-inaugura-remodelacion-de-su-puesto-de-control-fronterizo/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+    "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+    "snippet": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown....",
+    "date": "2026-12-07T00:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+    "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
+    "snippet": "Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has....",
+    "date": "2026-12-06T23:45:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
+    "title": "iOS vs. Android: How their security approaches differ",
+    "snippet": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long)....",
+    "date": "2026-12-06T23:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+    "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
+    "snippet": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance....",
+    "date": "2026-12-06T23:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+    "title": "5 cool apps you should try out on your iPhone Duo",
+    "snippet": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen....",
+    "date": "2026-12-06T22:15:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470595",
+    "title": "Región de Los Lagos da inicio oficial a temporada de cruceros 2026-2027",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario La Empresa Portuaria Puerto Montt (Empormontt) y la Municipalidad de Puerto Montt dieron el vamos oficial\nLa entrada Región de Los Lagos da inicio oficial a temporada de cru...",
+    "date": "2026-12-06T22:00:11",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/region-de-los-lagos-da-inicio-oficial-a-temporada-de-cruceros-2026-2027/",
+    "category": "LOGÍSTICA"
+  },
+  {
     "id": "https://portalportuario.cl/?p=470585",
     "title": "Puerto Coronel atiende escala inaugural del portacontenedores MSC Sary",
     "snippet": "Por Redacción PortalPortuario @PortalPortuario Puerto Coronel atendió la escala inaugural del portacontenedores MSC Sary, lo que se dio en el\nLa entrada Puerto Coronel atiende escala inaugural del portacontenedores MSC S...",
@@ -7,6 +124,15 @@
     "source": "PORTAL PORTUARIO",
     "url": "https://portalportuario.cl/puerto-coronel-atiende-escala-inaugural-del-portacontenedores-msc-sary/",
     "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+    "title": "The downsides of switching from Fitbit to Apple Watch",
+    "snippet": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit....",
+    "date": "2026-12-06T21:00:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+    "category": "MERCADO"
   },
   {
     "id": "https://techcrunch.com/?p=3195780",
@@ -250,6 +376,15 @@
     "source": "PORTAL PORTUARIO",
     "url": "https://portalportuario.cl/transferencia-de-carga-en-puerto-de-iquique-crece-4-a-octubre-de-2026/",
     "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
+    "snippet": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organiz...",
+    "date": "2026-12-06T13:00:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+    "category": "TRIBUTARIO"
   },
   {
     "id": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-domingo-6-diciembre-2026-1102775.aspx",
@@ -774,6 +909,15 @@
     "category": "TRIBUTARIO"
   },
   {
+    "id": "CBMiwAFBVV95cUxQSU5qeW81QmRxTVJMZ0RJd3VROHJhX0FJWXprbmVhRzItX2xodWY2MFBYcWxEbTJPalVwX3g5czNwdEo4czJ5TWJkdkdsV3FraDlpVkJVeHdLel85NDVlYjRrdWNCR2Z0bzZXcElBNE5hTDhJT3o0RllXUnduVXlZSFNrUmh2bUhVbXNmZEc3cjFYNm5lZlVxdjBhM2xMR240bDEwRWhtbjJ4VWRuSW1fazd6Y3RGTnFjNGpoNlVySkg",
+    "title": "Huancayo: almacén de pirotécnicos queda destruido tras explosión e incendio en Chilca - tvperu.gob.pe",
+    "snippet": "Huancayo: almacén de pirotécnicos queda destruido tras explosión e incendio en Chilca  tvperu.gob.pe...",
+    "date": "2026-12-05T13:00:00",
+    "source": "INDECOPI",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSU5qeW81QmRxTVJMZ0RJd3VROHJhX0FJWXprbmVhRzItX2xodWY2MFBYcWxEbTJPalVwX3g5czNwdEo4czJ5TWJkdkdsV3FraDlpVkJVeHdLel85NDVlYjRrdWNCR2Z0bzZXcElBNE5hTDhJT3o0RllXUnduVXlZSFNrUmh2bUhVbXNmZEc3cjFYNm5lZlVxdjBhM2xMR240bDEwRWhtbjJ4VWRuSW1fazd6Y3RGTnFjNGpoNlVySkg?oc=5",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://www.xataka.com/empresas-y-economia/todos-deberiamos-saber-que-cobra-todo-mundo-idea-a-que-espana-siempre-se-ha-resistido-inevitable",
     "title": "Todos deberíamos saber lo que cobra todo el mundo: la idea a la que España siempre se ha resistido ya es inevitable",
     "snippet": "M. volvió a buscar trabajo después de estar unos cuantos años sin hacerlo y decidió que uno de sus límites iba a estar en algo que, cuando entró en el mercado laboral, aceptaba, en un todo por empezar a hacer entrevistas...",
@@ -1204,149 +1348,5 @@
     "source": "THE VERGE",
     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
     "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470365",
-    "title": "Movimiento de carga portuaria en Región del Bio Bio baja 7,3% en octubre de 2026",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario La carga total movilizada y manipulada por los puertos de la Región del Bio Bio alcanzó\nLa entrada Movimiento de carga portuaria en Región del Bio Bio baja 7,3% en octubre d...",
-    "date": "2026-12-04T18:30:27",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/movimiento-de-carga-portuaria-en-region-del-bio-bio-baja-73-en-octubre-de-2026/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
-    "title": "La UE se prepara para vetar el gas ruso, pero antes ha disparado sus compras hasta los 10.200 millones",
-    "snippet": "Desde la invasión de Ucrania en 2022, la Unión Europea intenta reducir su dependencia energética en general y de Rusia en particular. Pero no se le está dando del todo bien. Según un informe de la ONG Urgewald, en lo que...",
-    "date": "2026-12-04T18:30:26",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1050460",
-    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-    "snippet": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPo...",
-    "date": "2026-12-04T17:53:03",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/medicina-y-salud/han-soltado-nueve-bisontes-europeos-guadalajara-para-combatir-cambio-climatico",
-    "title": "Han soltado nueve bisontes europeos en Guadalajara para combatir el cambio climático",
-    "snippet": "A finales de enero, nueve bisontes europeos pisaron por primera vez los montes de El Recuenco, en pleno Alto Bajo en Guadalajara. La idea detrás de este movimiento era usar a estos herbívoros como cortafuegos vivos y ali...",
-    "date": "2026-12-04T17:50:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/medicina-y-salud/han-soltado-nueve-bisontes-europeos-guadalajara-para-combatir-cambio-climatico",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470426",
-    "title": "Fotos: Oosterdam se consagra como el crucero de mayor eslora en amarrar a Terminal 2 del Puerto de Valparaíso",
-    "snippet": "El Terminal 2 del Puerto de Valparaíso, concesionado a Terminal Portuario Valparaíso (TPV), registró un nuevo récord con el arribo\nLa entrada Fotos: Oosterdam se consagra como el crucero de mayor eslora en amarrar a Term...",
-    "date": "2026-12-04T17:45:14",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/fotos-oosterdam-se-consagra-como-el-crucero-de-mayor-eslora-en-amarrar-a-terminal-2-del-puerto-de-valparaiso/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-    "title": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-    "snippet": "Grabar una reunión, una entrevista o una clase universitaria es fácil, el problema llega después cuando hay que escuchar de nuevo el audio, extraer las ideas clave y pasarlas a limpio. Para automatizar esa parte sin depe...",
-    "date": "2026-12-04T17:00:27",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
-    "title": "Este walkie-talkie funciona por WiFi para que los niños hablen sin móvil ni tarjeta SIM",
-    "snippet": "Durante la campaña navideña, el primer teléfono móvil suele colarse en muchas cartas de niños que aún no tienen edad para gestionar el acceso libre a internet o redes sociales. Entre un juguete tradicional sin utilidad r...",
-    "date": "2026-12-04T16:46:19",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470296",
-    "title": "Antaq abre consulta pública para arrendamiento de área RDJ10 en Puerto de Río de Janeiro",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario PortosRio está cerca de arrendar otra terminal en el Puerto de Río de Janeiro. La Agencia\nLa entrada Antaq abre consulta pública para arrendamiento de área RDJ10 en Puerto d...",
-    "date": "2026-12-04T16:30:09",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/antaq-abre-consulta-publica-para-arrendamiento-de-area-rdj10-en-puerto-de-rio-de-janeiro/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://rpp.pe/1721234",
-    "title": "Puerto de Chimbote perdió la mitad de su carga en cinco años y cedió mercancías al Callao: APN declara su modernización",
-    "snippet": "Chimbote busca recuperar la carga que históricamente se desvió al Callao por su pobre infraestructura. La APN declaró el proyecto de modernización al puerto. Obras demandarán US$164 millones y elevarían su capacidad oper...",
-    "date": "2026-12-04T16:00:31",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/puerto-de-chimbote-proyecta-elevar-en-655-su-capacidad-operativa-con-nuevas-inversiones-noticia-1721234",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1050352",
-    "title": "Sonos adds iPhone home screen widgets to its iOS app",
-    "snippet": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having t...",
-    "date": "2026-12-04T16:00:12",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/mujer-eeuu-empaqueto-querer-a-su-gato-preparaba-envio-amazon-animal-acabo-viajando-casi-1-000-km",
-    "title": "Un gato se coló en un paquete de Amazon y acabó recorriendo casi 1.000 kilómetros sin que nadie se enterara",
-    "snippet": "Si tienes gatos sabrás que es más fácil contener una turba enfurecida que evitar que tu minino se meta en esa caja de cartón que acabas de desembalar. Rebekah Veal, una mujer de Dakota del Sur, acaba de comprobarlo de un...",
-    "date": "2026-12-04T16:00:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/mujer-eeuu-empaqueto-querer-a-su-gato-preparaba-envio-amazon-animal-acabo-viajando-casi-1-000-km",
-    "category": "MERCADO"
-  },
-  {
-    "id": "6b11b22e7e6645036729a3b4",
-    "title": "Jensen Huang’s Testimony Was an Embarrassment",
-    "snippet": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go....",
-    "date": "2026-12-04T16:00:00",
-    "source": "WIRED",
-    "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/mayor-rebaja-galaxy-watch-ultra2-llega-justo-despues-cyber-monday-uno-mejores-relojes-android",
-    "title": "La mayor rebaja del Galaxy Watch Ultra2 llega justo después del Cyber Monday: es uno de los mejores relojes con Android",
-    "snippet": "Si pensamos en un dispositivo con el apellido Ultra que haya salido hace poco, inevitablemente va a ser caro. Al menos de salida, porque a medida que pasa el tiempo es más probable encontrarlo con una buena oferta. Eso e...",
-    "date": "2026-12-04T15:30:25",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/mayor-rebaja-galaxy-watch-ultra2-llega-justo-despues-cyber-monday-uno-mejores-relojes-android",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
-    "title": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
-    "snippet": "Hablemos de un muro, de un coche a 56,3 kilómetros por hora y, como mucho, de 200 milisegundos. El choque, con ligerísimas variaciones, es siempre el mismo y ha ocurrido 55.049 veces, con diez coches distintos. Todas den...",
-    "date": "2026-12-04T15:15:12",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1050329",
-    "title": "Jensen Huang’s testimony does not compute",
-    "snippet": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a p...",
-    "date": "2026-12-04T15:03:43",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/estos-auriculares-puedes-colgar-llavero-cuentan-audio-espacial-25-horas-bateria",
-    "title": "Estos auriculares los puedes colgar en el llavero y cuentan con audio espacial y más de 25 horas de batería",
-    "snippet": "Si eres de los que le encanta llevarse la música a todas partes pero no llevas bolso o mochila y odias que el estuche de los auriculares no te quepa en el bolsillo del pantalón (o abulte demasiado) o temes perderlo, la f...",
-    "date": "2026-12-04T15:02:23",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/estos-auriculares-puedes-colgar-llavero-cuentan-audio-espacial-25-horas-bateria",
-    "category": "TRIBUTARIO"
   }
 ]
