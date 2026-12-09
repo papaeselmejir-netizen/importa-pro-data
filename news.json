@@ -1,5 +1,347 @@
 [
   {
+    "id": "https://andina.pe/agencia/noticia-expocafe-peru-16-organizaciones-y-mipymes-generan-expectativa-negocios-881000-1103142.aspx",
+    "title": "Expocafé Perú: 16 organizaciones y mipymes generan expectativa de negocios por US$ 881,000",
+    "snippet": "Un total de 16 organizaciones y mipymes, beneficiarias de la Ruta Productiva Exportadora (RPE) y el programa Perú Exporta Industria del Ministerio de Comercio Exterior y Turismo (Mincetur), esperan concretar negocios por...",
+    "date": "2026-12-09T15:54:40",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-expocafe-peru-16-organizaciones-y-mipymes-generan-expectativa-negocios-881000-1103142.aspx",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://andina.pe/agencia/noticia-el-cacao-los-mayas-se-origino-la-amazonia-peruana-esto-revela-estudio-cientifico-1098640.aspx",
+    "title": "¿El cacao de los mayas se originó en la Amazonía peruana? Esto revela estudio científico",
+    "snippet": "Una investigación científica universitaria, realizada en la provincia de Luya, del departamento de Amazonas, arroja datos novedosos respecto al origen de una variedad de cacao que, según los estudios realizados hasta el ...",
+    "date": "2026-12-09T15:50:27",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-el-cacao-los-mayas-se-origino-la-amazonia-peruana-esto-revela-estudio-cientifico-1098640.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/magnet/obras-ampliacion-l11-metro-madrid-desvelaron-embarcadero-siglo-xviii-sus-restos-se-expondran-futura-estacion",
+    "title": "Las obras de la ampliación de la L11 de Metro Madrid desvelaron un embarcadero del siglo XVIII: sus restos se expondrán en la futura estación",
+    "snippet": "La ampliación de la Línea 11 de Metro en Madrid no solo es un proyecto que pretende mejorar la infraestructura de transporte público de la ciudad, sino que también se ha convertido en una ventana al pasado. Y es que los ...",
+    "date": "2026-12-09T15:48:25",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/magnet/obras-ampliacion-l11-metro-madrid-desvelaron-embarcadero-siglo-xviii-sus-restos-se-expondran-futura-estacion",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/medicina-y-salud/australia-ha-fracasado-su-intento-prohibir-moviles-menores-16-anos-reino-unido-quiere-intentarlo-a-su-manera",
+    "title": "Australia ha fracasado en su intento por prohibir los móviles de menores de 16 años. Reino Unido quiere intentarlo a su manera",
+    "snippet": "El titular es que el Reino Unido va a prohibir las redes sociales para menores de 16 años. La letra pequeña, en cambio, es mucho más interesante. La norma británica no veta una lista de empresas, sino un tipo de diseño. ...",
+    "date": "2026-12-09T15:38:22",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/medicina-y-salud/australia-ha-fracasado-su-intento-prohibir-moviles-menores-16-anos-reino-unido-quiere-intentarlo-a-su-manera",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/moviles/fabricar-moviles-caro-para-todas-marcas-asi-que-gana-unica-que-puede-subir-precios-perder-clientes-apple",
+    "title": "Fabricar móviles es más caro para todas las marcas, así que gana la única que puede subir precios sin perder clientes: Apple",
+    "snippet": "Los envíos mundiales de móviles han caído un 19% en el tercer trimestre, su peor dato para ese periodo desde 2012, según la consultora de mercado Counterpoint.\nLos del iPhone, en cambio, tan solo un 1%. De hecho Apple ha...",
+    "date": "2026-12-09T15:31:05",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/moviles/fabricar-moviles-caro-para-todas-marcas-asi-que-gana-unica-que-puede-subir-precios-perder-clientes-apple",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/movilidad/renfe-iryo-ouigo-venden-billetes-para-ave-a-andalucia-17-diciembre-problema-que-nadie-sabe-que-dia-volveran-trenes",
+    "title": "Renfe, Iryo y Ouigo ya venden billetes para el AVE a Andalucía el 17 de diciembre. El problema es que nadie sabe qué día volverán los trenes",
+    "snippet": "20 de noviembre de 2026, La Vanguardia recoge que Renfe, Iryo y Ouigo han abierto la venta de billetes para los trenes de alta velocidad que circulan entre Madrid y Sevilla. Los primeros viajes se iniciarán el próximo 13...",
+    "date": "2026-12-09T15:29:49",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/movilidad/renfe-iryo-ouigo-venden-billetes-para-ave-a-andalucia-17-diciembre-problema-que-nadie-sabe-que-dia-volveran-trenes",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/cine-y-tv/actor-donald-sutherland-recibir-su-oscar-no-me-merezco-tengo-artritis-tampoco-me-merezco-eso",
+    "title": "El actor Donald Sutherland, tras recibir su Oscar: \"No me lo merezco, pero tengo artritis, y tampoco me merezco eso\"",
+    "snippet": "Donald Sutherland se pasó casi seis décadas interpretando a algunos de los personajes más memorables del cine sin conseguir una sola nominación al Óscar. Cuando Hollywood decidió saldar aquella deuda en 2017, el actor ca...",
+    "date": "2026-12-09T15:19:30",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/cine-y-tv/actor-donald-sutherland-recibir-su-oscar-no-me-merezco-tengo-artritis-tampoco-me-merezco-eso",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=471091",
+    "title": "Puerto de Itaqui inaugura sitio de atraque 98 y amplía capacidad de transferencia de cargas",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Itaqui, en São Luís, estado de Maranhão, inauguró el sitio de atraque 98,\nLa entrada Puerto de Itaqui inaugura sitio de atraque 98 y amplía capacidad de transfe...",
+    "date": "2026-12-09T15:11:54",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/puerto-de-itaqui-inaugura-sitio-de-atraque-98-y-amplia-capacidad-de-transferencia-de-cargas/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/hoy-aldi-colchon-para-sofa-que-te-hace-masajes-ves-tele",
+    "title": "Hoy en Aldi el colchón para el sofá que te hace masajes mientras ves la tele",
+    "snippet": "Viene bien tener algún dispositivo que nos \"haga\" un masaje de vez en cuando, sobre todo si podemos tenerlo en casa y utilizarlo cuando queramos. Para ello, Aldi ha lanzado hoy un colchón de masaje de la marca Ambiano, e...",
+    "date": "2026-12-09T15:00:59",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/hoy-aldi-colchon-para-sofa-que-te-hace-masajes-ves-tele",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
+    "title": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
+    "snippet": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos ra...",
+    "date": "2026-12-09T15:00:59",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=471056",
+    "title": "Naviera griega es incluida en lista de sanciones de EE.UU. por facilitar envíos de petróleo iraní",
+    "snippet": "Por Redacción PortalPortuario/Agencia Anadolu @PortalPortuario Estados Unidos impuso sanciones contra lo que calificó como una &#8220;red global de facilitadores del\nLa entrada Naviera griega es incluida en lista de sanc...",
+    "date": "2026-12-09T14:30:39",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/naviera-griega-es-incluida-en-lista-de-sanciones-de-ee-uu-por-facilitar-envios-de-petroleo-irani/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052532",
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "snippet": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will b...",
+    "date": "2026-12-09T14:30:00",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.cnet.com/rss/news/5291391",
+    "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
+    "snippet": "Researchers specifically focused on SpaceX’s Colossus 2 emissions....",
+    "date": "2026-12-09T14:17:00",
+    "source": "CNET",
+    "url": "https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/action-solucion-para-encender-apagar-luces-navidad-pequenos-electrodomesticos-9-euros",
+    "title": "Ya en Action la solución barata para encender y apagar las luces de Navidad (o pequeños electrodomésticos) desde el sofá",
+    "snippet": "No siempre hace falta montar un ecosistema domótico conectado al router ni configurar aplicaciones en el teléfono para encender y apagar una lámpara de pie, las luces navideñas o un calefactor desde el sofá. Para quienes...",
+    "date": "2026-12-09T14:16:56",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/action-solucion-para-encender-apagar-luces-navidad-pequenos-electrodomesticos-9-euros",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
+    "title": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
+    "snippet": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del paí...",
+    "date": "2026-12-09T14:16:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
+    "category": "LEGAL"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052759",
+    "title": "Spotify added a new catalog of unlimited audiobooks",
+    "snippet": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles tha...",
+    "date": "2026-12-09T14:09:16",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
+    "title": "A precio de outlet este proyector con Google TV, altavoces Harman Kardon y batería para ver pelis en casa o fuera de ella",
+    "snippet": "La Navidad es ideal para hacer un repaso de las películas Navideñas, sobre todo si lo hacemos con familiares o amigos. Para ello, viene bien tener a mano un buen proyector como lo es el Xgimi MoGo 4 Laser, que además aho...",
+    "date": "2026-12-09T14:00:52",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3196396",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "snippet": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy....",
+    "date": "2026-12-09T14:00:00",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052513",
+    "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+    "snippet": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its a...",
+    "date": "2026-12-09T14:00:00",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://andina.pe/agencia/noticia-muertes-calor-extremo-se-han-duplicado-latinoamerica-los-ultimos-anos-1103126.aspx",
+    "title": "Muertes por calor extremo se han duplicado en Latinoamérica en los últimos años",
+    "snippet": "Las muertes atribuibles al calor extremo se han duplicado en América Latina en los últimos años y si en el periodo 2006-2016 fueron 9.476, entre 2016 y 2023 esta cifra ascendió hasta las 18.927 personas, según el informe...",
+    "date": "2026-12-09T13:53:05",
+    "source": "ANDINA",
+    "url": "https://andina.pe/agencia/noticia-muertes-calor-extremo-se-han-duplicado-latinoamerica-los-ultimos-anos-1103126.aspx",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
+    "title": "España tenía todo preparado para presentar un submarino que no tiene nadie. Todo menos el acuerdo entre quienes lo fabrican y quienes lo reciben",
+    "snippet": "España estaba lista para recibir su segundo submarino de nueva generación, el S-82 Narciso Monturiol. Tras dos décadas de retrasos, sobrecostes y desafíos tecnológicos, la ceremonia de entrega debía celebrarse el 10 de d...",
+    "date": "2026-12-09T13:52:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
+    "title": "Brad Pitt sobre ser actor: \"Es muy intenso, trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco\"",
+    "snippet": "El equilibrio entre la vida profesional y personal no es un asunto ajeno a los actores, ni siquiera a las grandes estrellas de Hollywood como Brad Pitt. A pesar del glamour y los focos, muchos artistas también se enfrent...",
+    "date": "2026-12-09T13:46:56",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/esta-freidora-aire-cosori-ha-bajado-precio-que-perfecta-para-regalar-navidad",
+    "title": "Esta freidora de aire Cosori ha bajado tanto de precio que es perfecta para regalar en Navidad",
+    "snippet": "Las freidoras de aire son dispositivos bastante prácticos, sobre todo si tenemos poco tiempo para preparar platos o buscamos algo que nos pueda solucionar la papeleta si no tenemos horno. Y la Cosori Turbo Blaze es ideal...",
+    "date": "2026-12-09T13:30:57",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/esta-freidora-aire-cosori-ha-bajado-precio-que-perfecta-para-regalar-navidad",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
+    "title": "Europa revive el fantasma del apagón: 27 minutos de tensión en la red por falta de viento y sol",
+    "snippet": "Por los pelos. La falta simultánea de viento y sol, unida a una demanda eléctrica superior a la prevista, ha puesto en jaque al sistema eléctrico europeo. El pasado lunes 7 de diciembre, el continente se sumió en una Dun...",
+    "date": "2026-12-09T13:26:13",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa",
+    "title": "Oferta en Action: esta cámara de vigilancia cuesta 14,95 euros y rota para cubrir toda la habitación de casa",
+    "snippet": "Action suele tener muchas ofertas que va renovando cada poco tiempo, y en esta semana la tienda ha lanzado un descuento en la LSC Smart Connect, una cámara de vigilancia para interiores que se puede comprar en los establ...",
+    "date": "2026-12-09T13:00:59",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/oferta-action-esta-camara-vigilancia-cuesta-14-95-euros-rota-para-cubrir-toda-habitacion-casa",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470842",
+    "title": "Puerto de Bergen recibe 11 mil toneladas de café en un año",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Bergen comunicó que una cuarta parte del café que se consume en Noruega\nLa entrada Puerto de Bergen recibe 11 mil toneladas de café en un año se publicó primero...",
+    "date": "2026-12-09T13:00:50",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/puerto-de-bergen-recibe-11-mil-toneladas-de-cafe-en-un-ano/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.xataka.com/espacio/jefe-militar-estados-unidos-pacifico-confirma-china-ha-disparado-arma-espacio",
+    "title": "El jefe militar de Estados Unidos en el Pacífico lo confirma: China ya ha disparado un arma desde el espacio",
+    "snippet": "Los tira y afloja entre China y Estados Unidos en el espacio no son ningún secreto. No hablamos solo de la carrera por llegar a la Luna. También es cada vez más evidente que hay una contienda real entre ambos países y qu...",
+    "date": "2026-12-09T12:57:35",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/espacio/jefe-militar-estados-unidos-pacifico-confirma-china-ha-disparado-arma-espacio",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
+    "title": "Microsoft ha pedido que regulen la IA. Lo que de verdad propone es que el control pase por su nube",
+    "snippet": "Anoche contamos en Xataka los límites que Microsoft quiere poner a la IA, empezando por prohibir por ley las aplicaciones diseñadas para romper el cifrado y terminando por la automejora recursiva sin control humano.\nEs l...",
+    "date": "2026-12-09T12:46:52",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/ecologia-y-naturaleza/hay-batalla-a-cuchillo-modelos-meteorologicos-para-saber-esa-masa-polr-que-se-dirige-nosotros-va-a-terminar-llegando",
+    "title": "Hay una batalla a cuchillo entre modelos meteorólogicos para saber si esa masa polr que se dirige hacia nosotros va a terminar llegando",
+    "snippet": "Hay una masa de aire terriblemente frío en el norte. No sabemos hacia dónde va, pero los meteorólogos están preocupados. Para entenderlo, tenemos que dar un rodeo.\nEn 1994, un investigador del servicio meteorológico esta...",
+    "date": "2026-12-09T12:31:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/ecologia-y-naturaleza/hay-batalla-a-cuchillo-modelos-meteorologicos-para-saber-esa-masa-polr-que-se-dirige-nosotros-va-a-terminar-llegando",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/cinco-ideas-para-regalar-a-techie-navidad-dar-clavo-presupuesto-maximo-55-euros",
+    "title": "Cinco ideas para regalar a un techie por Navidad y dar en el clavo con un presupuesto máximo de 55 euros",
+    "snippet": "Queda muy poco para que llegue la Navidad, por lo que es un buen momento para ir comprando los regalos y que no nos pille el toro. Por esta razón, vamos a repasar cinco ideas para techies con las que dar en el clavo con ...",
+    "date": "2026-12-09T12:30:55",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/cinco-ideas-para-regalar-a-techie-navidad-dar-clavo-presupuesto-maximo-55-euros",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/medicina-y-salud/dieta-cristiano-ronaldo-desayuna-cafe-huevos-aguacate-nada-azucar-absolutamente-nada-azucar",
+    "title": "Giorgio Barone, chef: “Cristiano Ronaldo desayuna café con huevos y aguacate sin nada de azúcar. Absolutamente nada de azúcar”",
+    "snippet": "Cristiano Ronaldo es visto por muchos como un auténtico ídolo debido a su gran fama en el ámbito futbolístico en el Real Madrid y también en la selección portuguesa. Pero con sus 41 años, muchas personas se pueden llegar...",
+    "date": "2026-12-09T12:25:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/medicina-y-salud/dieta-cristiano-ronaldo-desayuna-cafe-huevos-aguacate-nada-azucar-absolutamente-nada-azucar",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470910",
+    "title": "India autoriza a refinerías estatales a fletar buques vinculados con China y Hong Kong",
+    "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario India autorizó a sus refinerías estatales a fletar buques con bandera, propiedad y operación de\nLa entrada India autoriza a refinerías estatales a fletar buq...",
+    "date": "2026-12-09T12:00:05",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/india-autoriza-a-refinerias-estatales-a-fletar-buques-vinculados-con-china-y-hong-kong/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470993",
+    "title": "Damen firma contrato con chilena CPT Towage para remolcador ASD 2312",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario Damen Shipyards Group firmó un contrato con la empresa chilena CPT Towage para la entrega de\nLa entrada Damen firma contrato con chilena CPT Towage para remolcador ASD 2312 ...",
+    "date": "2026-12-09T11:32:27",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/damen-firma-contrato-con-chilena-cpt-towage-para-remolcador-asd-2312/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://rpp.pe/1721925",
+    "title": "Precio del dólar Perú y tipo de cambio hoy 09 de diciembre del 2026",
+    "snippet": "En Perú, el tipo de cambio para hoy miércoles 09 de diciembre es de  S/3.47 según el Banco Central de Reserva Del Perú....",
+    "date": "2026-12-09T11:05:39",
+    "source": "RPP ECON",
+    "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-09-de-diciembre-del-2026-noticia-1721925",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470605",
+    "title": "Robustel obtiene homologación de DNV para soluciones de ciberseguridad marítima",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario Robustel, proveedor global de soluciones de conectividad IoT industrial y redes, anunció que su switch MG460\nLa entrada Robustel obtiene homologación de DNV para soluciones ...",
+    "date": "2026-12-09T11:00:44",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/robustel-obtiene-homologacion-de-dnv-para-soluciones-de-ciberseguridad-maritima/",
+    "category": "LEGAL"
+  },
+  {
+    "id": "https://lacamara.pe/?p=105261",
+    "title": "Rueda empresarial entre supermercados y proveedores generó S/ 11,7 millones en expectativas de negocio",
+    "snippet": "La Cámara de Comercio de Lima (CCL), a través de su Centro de Comercio Exterior (CCEX), realizó el II Encuentro Empresarial de Supermercados y Distribuidores 2026, generando S/ 11,7 millones en expectativa de negocio par...",
+    "date": "2026-12-09T11:00:27",
+    "source": "LA CÁMARA (CCL)",
+    "url": "https://lacamara.pe/rueda-empresarial-entre-supermercados-y-proveedores-genero-s-117-millones-en-expectativas-de-negocio/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470614",
+    "title": "Alcalde de San Antonio asegura que Puerto Exterior será un aporte al desarrollo económico de la ciudad",
+    "snippet": "Por Gabriel Campos Roullet  @PortalPortuario Omar Vera, alcalde de San Antonio, aseguró que el proyecto Puerto Exterior aportará al desarrollo\nLa entrada Alcalde de San Antonio asegura que Puerto Exterior será un aporte ...",
+    "date": "2026-12-09T10:00:49",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/alcalde-de-san-antonio-asegura-que-puerto-exterior-sera-un-aporte-al-desarrollo-economico-de-la-ciudad/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=470985",
+    "title": "Brasil implementará un sistema de gestión del tráfico de embarcaciones en sus puertos",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario La Autoridad Portuaria Federal (Codeba) y la Companhia Docas do Rio Grande do Norte (Codern) firmaron \nLa entrada Brasil implementará un sistema de gestión del tráfico de em...",
+    "date": "2026-12-09T04:26:18",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/brasil-implementara-un-sistema-de-gestion-del-trafico-de-embarcaciones-en-sus-puertos/",
+    "category": "LOGÍSTICA"
+  },
+  {
     "id": "https://portalportuario.cl/?p=470622",
     "title": "Puerto de Londres suma nuevas rutas de importación de petróleo tras situación en Medio Oriente",
     "snippet": "Por Redacción PortalPortuario @PortalPortuario El Informe Trimestral de Comercio de la Autoridad Portuaria de Londres mostró un cambio en las\nLa entrada Puerto de Londres suma nuevas rutas de importación de petróleo tras...",
@@ -504,6 +846,15 @@
     "category": "TRIBUTARIO"
   },
   {
+    "id": "CBMivwFBVV95cUxNN2Y0OHNrSVZMTUxNeUVmYlV1SUxWZjBjRkFPSkszRUM3UGk5dTRhVnBhZmJaUFQwSjFDM3dJT1h1d0ExN3lybnRBUmp4VkpOWXM2Qm5lY3lFWE9wb0tkSWIyM3oxVF95WXgxM3IyRHhFOE45UGl4LXJ4eWxRMHpFTjIwNG5WU1dQLWRLS0hkaUlmdkRXNm5lcVBrTndRak9SR0dHQTUydzBtRDNDdmI4OGQ1QUJYYktYb3FEeWp4NA",
+    "title": "Indecopi y Digemid eliminan más de 100 anuncios de productos falsificados en plataforma online - tvperu.gob.pe",
+    "snippet": "Indecopi y Digemid eliminan más de 100 anuncios de productos falsificados en plataforma online  tvperu.gob.pe...",
+    "date": "2026-12-08T13:30:26",
+    "source": "INDECOPI",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2Y0OHNrSVZMTUxNeUVmYlV1SUxWZjBjRkFPSkszRUM3UGk5dTRhVnBhZmJaUFQwSjFDM3dJT1h1d0ExN3lybnRBUmp4VkpOWXM2Qm5lY3lFWE9wb0tkSWIyM3oxVF95WXgxM3IyRHhFOE45UGl4LXJ4eWxRMHpFTjIwNG5WU1dQLWRLS0hkaUlmdkRXNm5lcVBrTndRak9SR0dHQTUydzBtRDNDdmI4OGQ1QUJYYktYb3FEeWp4NA?oc=5",
+    "category": "LEGAL"
+  },
+  {
     "id": "https://www.xataka.com/seleccion/auriculares-que-regalaria-navidad-como-autorregalo-tienen-buena-cancelacion-ruido-comodisimos",
     "title": "Los auriculares que regalaría por Navidad (o como autorregalo). Tienen buena cancelación de ruido y son comodísimos",
     "snippet": "Han pasado unos cuantos años desde que di el salto a la marca Anker con unos auriculares que cada vez me gustan más. La marca suele ofrecer una relación calidad-precio excelente en sus auriculares de diadema y los Soundc...",
@@ -691,6 +1042,15 @@
     "source": "PORTAL PORTUARIO",
     "url": "https://portalportuario.cl/fondo-soberano-de-arabia-saudita-lanza-una-empresa-de-puertos-y-logistica/",
     "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.freightos.com/?p=58832",
+    "title": "Asia – Europe ocean rates climbing, while transpac cools – December 8, 2026 Update",
+    "snippet": "Weekly highlights Ocean rates &#8211; Freightos Baltic Index Air rates &#8211; Freightos Air Index Analysis Lunar New Year is ten weeks away. In the previous two years container rates started climbing about nine weeks be...",
+    "date": "2026-12-08T05:40:24",
+    "source": "FREIGHTOS",
+    "url": "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/",
+    "category": "MERCADO"
   },
   {
     "id": "https://portalportuario.cl/?p=470832",
@@ -988,365 +1348,5 @@
     "source": "TECHCRUNCH",
     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
     "category": "MERCADO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1051347",
-    "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-    "snippet": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta wor...",
-    "date": "2026-12-07T18:27:31",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
-    "title": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
-    "snippet": "Las aerolíneas low cost cada vez son más estrictas respecto al equipaje de mano en cabina. Las mochilas dimensionadas específicamente para colocarse bajo el asiento se han convertido en el recurso habitual para escapadas...",
-    "date": "2026-12-07T18:16:20",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
-    "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?",
-    "snippet": "Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games....",
-    "date": "2026-12-07T18:15:00",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
-    "title": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
-    "snippet": "Algo que no hemos parado de escuchar es que los alimentos ultraprocesados empujan a comer más, pero la pregunta que debemos hacernos es por qué. En este caso, los sospechosos que tenemos encima de la mesa son los azúcare...",
-    "date": "2026-12-07T18:04:20",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/",
-    "title": "Can your iPhone 18 Pro really replace a dedicated digital camera?",
-    "snippet": "Apple's iPhone 18 Pro can take great shots, but bigger sensors, real glass, and more control mean it's still no match over a dedicated camera in skilled hands....",
-    "date": "2026-12-07T17:45:00",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://rpp.pe/1721671",
-    "title": "Anillo Vial Periférico: aprueban estudio ambiental de tramo que conectará cuatro distritos de Lima y Callao",
-    "snippet": "El Tramo 1 comprende 8,7 kilómetros y forma parte del megaproyecto de 34,8 kilómetros que conectará 12 distritos de Lima y Callao. La ejecución de las obras está prevista para el primer semestre de 2027, según el cronogr...",
-    "date": "2026-12-07T17:06:10",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/anillo-vial-periferico-aprueban-estudio-ambiental-de-tramo-que-conectara-cuatro-distritos-de-lima-y-callao-noticia-1721671",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
-    "title": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
-    "snippet": "China ha incluido los microdramas entre las industrias culturales que quiere desarrollar hasta 2030. Ahora exige, eso sí, que salgan muchos menos jefes millonarios y mandones.\n\nMenos jefazos- El regulador audiovisual chi...",
-    "date": "2026-12-07T17:00:29",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/estos-auriculares-buenos-bonitos-muy-baratos-29-99-euros-descuento-57-regalo-perfecto-para-navidad",
-    "title": "Estos auriculares buenos, bonitos y muy baratos (29,99 euros) con descuento del 57% es el regalo perfecto para Navidad",
-    "snippet": "¿Qué regalar por Navidad? Puede que esta pregunta nos la hagamos todos los años y realmente es fácil elegir, sobre todo si tenemos que hacerlo a un techie. Si tenemos poco presupuesto y buscamos algo bueno, bonito y bara...",
-    "date": "2026-12-07T16:34:30",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/estos-auriculares-buenos-bonitos-muy-baratos-29-99-euros-descuento-57-regalo-perfecto-para-navidad",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
-    "title": "Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderamente lo difícil",
-    "snippet": "Parece que fue ayer cuando Estados Unidos y Google vetaron a Huawei y le dejaban en una situación delicada. Su amplia cartera de productos (y su indudable buen hacer), el mercado asiático y un alarde de resiliencia chino...",
-    "date": "2026-12-07T16:00:21",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
-    "title": "Lidl pone a la venta hoy un palomitero dos en uno con brazo agitador eléctrico por menos de 25 euros",
-    "snippet": "Lidl tampoco para de añadir pequeños electrodomésticos a su catálogo en Navidad. Estamos en una época del año donde pega (y mucho) hacer un buen maratón de series y pelis en el sofá. Y, para ello, pocas cosas hay mejores...",
-    "date": "2026-12-07T15:16:23",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
-    "title": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
-    "snippet": "La IA se ha convertido en la excusa favorita de muchas tecnológicas para recortar plantillas, mientras a los más jóvenes les cuesta más entrar en el sector. Narayana Murthy, fundador de Infosys, defiende ahora lo contrar...",
-    "date": "2026-12-07T15:00:19",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=105170",
-    "title": "Precio del dólar en Perú hoy, 7 de diciembre de 2026",
-    "snippet": "De acuerdo con la Superintendencia Nacional de Aduanas y de Administración Tributaria (Sunat), el tipo de cambio oficial de este lunes 7 de diciembre a las 9:35 a. m. se sitúa en S/3.474 para la compra y S/3.478 para la ...",
-    "date": "2026-12-07T14:38:53",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/precio-del-dolar-en-peru-hoy-7-de-diciembre-de-2026/",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://andina.pe/agencia/noticia-cual-es-cotizacion-del-dolar-hoy-lunes-7-diciembre-del-2026-1102871.aspx",
-    "title": "¿Cuál es la cotización del dólar hoy lunes 7 de diciembre del 2026?",
-    "snippet": "El precio del dólar inició bajando frente al sol en la sesión cambiaria de hoy en un contexto de volatilidad de la moneda en el mercado regional....",
-    "date": "2026-12-07T14:30:29",
-    "source": "ANDINA",
-    "url": "https://andina.pe/agencia/noticia-cual-es-cotizacion-del-dolar-hoy-lunes-7-diciembre-del-2026-1102871.aspx",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
-    "title": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
-    "snippet": "Durante más de medio siglo, el paradero de La Minerve, un submarino diésel-eléctrico francés, fue un misterio. Desapareció el 27 de enero de 1968 con sus 52 tripulantes, y las sucesivas campañas para localizarlo fracasar...",
-    "date": "2026-12-07T14:30:23",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
-    "title": "Si quieres un móvil que haga buenas fotos, esta sería mi elección: un Google Pixel que vuelve de oferta tras el Black Friday",
-    "snippet": "Una de las mejores ofertas en móviles durante el Black Friday fue la del Google Pixel 11 Pro XL que bajó hasta 949 euros. Tras unos días, volvemos a encontrarlo de oferta a un precio similar, ya que MediaMarkt ahora mism...",
-    "date": "2026-12-07T14:18:20",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
-    "title": "Amancio Ortega supera a Bernard Arnault y cierra el año con mucho que celebrar: convertirse en la mayor fortuna de Europa",
-    "snippet": "Amancio Ortega termina 2026 con un título que, hasta hace muy poco, parecía indiscutiblemente reservado a otro millonario. Según la lista de las mayores fortunas que elabora Forbes, el millonario leonés es la séptima may...",
-    "date": "2026-12-07T14:00:29",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://rpp.pe/1721628",
-    "title": "Indecopi pone bajo la lupa compra de Claro a Wow por posibles riesgos a la competencia en internet fijo",
-    "snippet": "Indecopi identificó posibles riesgos para la competencia en el mercado de internet fijo tras la propuesta de compra de Wow por parte de Claro. Se abrió una segunda fase de evaluación de hasta 90 días....",
-    "date": "2026-12-07T14:00:17",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/indecopi-pone-bajo-la-lupa-compra-de-claro-a-wow-por-posibles-riesgos-a-la-competencia-en-internet-fijo-noticia-1721628",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470612",
-    "title": "EE.UU.: Georgia Ports registra volúmenes récord de contenedores en noviembre",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Savannah registró volúmenes récord en noviembre, manejando 503.499 unidades equivalentes a contenedores de\nLa entrada EE.UU.: Georgia Ports registra volúmenes r...",
-    "date": "2026-12-07T14:00:02",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/ee-uu-georgia-ports-registra-volumenes-record-de-contenedores-en-noviembre/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1051170",
-    "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-    "snippet": "DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing Doo...",
-    "date": "2026-12-07T13:36:48",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx",
-    "title": "Emergencia en Lambayeque: lluvias intensas inundan cerca del 90 % de viviendas de Pacora",
-    "snippet": "Las lluvias de fuerte intensidad que se registran en el distrito de Pacora, provincia y región Lambayeque han provocado la inundación de aproximadamente el 90 % de las viviendas del centro de esta localidad, generando mo...",
-    "date": "2026-12-07T13:33:27",
-    "source": "ANDINA",
-    "url": "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470610",
-    "title": "Auge agrícola y minero podría tensionar logística de Argentina para 2035",
-    "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario Los sectores agropecuario y minero de Argentina podrían sumar unos 22 millones de toneladas métricas\nLa entrada Auge agrícola y minero podría tensionar logís...",
-    "date": "2026-12-07T13:30:49",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/auge-agricola-y-minero-podria-tensionar-logistica-de-argentina-para-2035/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
-    "title": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre el cifrado. Lo que le preocupa es el calendario",
-    "snippet": "El Centro Criptológico Nacional (CCN), que depende del CNI, ha salido a enfriar la alarma sobre el cifrado de la semana pasada. Según el organismo, la banca, la administración digital y las compras online siguen estando ...",
-    "date": "2026-12-07T13:30:27",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://andina.pe/agencia/noticia-peru-finalizo-27-medallas-su-actuacion-los-juegos-sudamericanos-escolares-2026-1102862.aspx",
-    "title": "Perú finalizó con 27 medallas su actuación en los Juegos Sudamericanos Escolares 2026",
-    "snippet": "La delegación peruana brilló con luz propia en los XXX Juegos Sudamericanos Escolares Guayaquil 2026 y terminó su actuación con un total de 27 medallas: 8 de oro, 9 de plata y 10 de bronce....",
-    "date": "2026-12-07T13:23:42",
-    "source": "ANDINA",
-    "url": "https://andina.pe/agencia/noticia-peru-finalizo-27-medallas-su-actuacion-los-juegos-sudamericanos-escolares-2026-1102862.aspx",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/",
-    "title": "3 cool ways to customize your iPhone's lock screen in iOS 27",
-    "snippet": "Apple's iPhone wallpaper options have quietly gotten a lot more interesting, and iOS 27 pushes them further, with most of the best ideas working in iOS 26 too....",
-    "date": "2026-12-07T13:15:00",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
-    "title": "Esta tele MiniLED es enorme (85 pulgadas) y está casi a mitad de precio. Es ideal para cine o gaming y su panel es antirreflejos",
-    "snippet": "Hemos comenzado la semana con muy buenas ofertas. Algunas incluso se acercan o igualan a las que vimos durante el Black Friday. Es lo que ha pasado con la Hisense 85U7S Pro, una smart TV enorme que ahora mismo se puede c...",
-    "date": "2026-12-07T13:13:25",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
-    "title": "El \"efecto halo\": los votos a los partidos anti-inmigración no aumentan en las zonas con más población migrante",
-    "snippet": "El pasado domingo, más de 4,5 millones de españoles validaron en las urnas las ideas de Vox. El partido liderado por Santiago Abascal aumentó sus votos en casi un 50% respecto a las elecciones de 2023 y pasó de 33 a 52 e...",
-    "date": "2026-12-07T13:00:29",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470602",
-    "title": "Berg Propulsion y Jiangsu Dajin superan hito de 100 proyectos de colaboración naval",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario Berg Propulsion alcanzó un hito en China, después de que los pedidos de sus sistemas de\nLa entrada Berg Propulsion y Jiangsu Dajin superan hito de 100 proyectos de colaborac...",
-    "date": "2026-12-07T13:00:02",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/berg-propulsion-y-jiangsu-dajin-superan-hito-de-100-proyectos-de-colaboracion-naval/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
-    "title": "Estos auriculares son de Sony y cuestan 89 euros. Son muy cómodos y nunca han estado más baratos",
-    "snippet": "Aunque en el Black Friday solemos ver muy buenas ofertas, no podemos obviar que durante la época pre-Navidad también hay descuentos muy golosos. Un buen ejemplo lo tenemos en los Sony WH-CH730N, unos auriculares bastante...",
-    "date": "2026-12-07T12:46:19",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
-    "title": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
-    "snippet": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados ...",
-    "date": "2026-12-07T12:30:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/controlar-tus-cortinas-a-distancia-muy-sencillo-este-invento-facil-instalar-obras",
-    "title": "Controlar tus cortinas a distancia es muy sencillo con este invento fácil de instalar y sin obras",
-    "snippet": "Cuando era pequeño y veía películas o series en las que aparecía una casa domotizada, pensaba que era algo irreal, que no llegaría a la mayoría de hogares. Pero hoy en día es más accesible que nunca. Un gesto como abrir ...",
-    "date": "2026-12-07T12:16:21",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/controlar-tus-cortinas-a-distancia-muy-sencillo-este-invento-facil-instalar-obras",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio",
-    "title": "China completa el diseño del CR450 tras 600.000 km de pruebas: aspira a tener el tren más rápido del mundo en servicio",
-    "snippet": "China lleva tiempo trabajando en la siguiente generación de sus trenes de alta velocidad. Ya hemos visto hasta dónde pueden llegar sus prototipos durante las pruebas, pero lo verdaderamente interesante de este proyecto n...",
-    "date": "2026-12-07T11:57:16",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o#0",
-    "title": "New 23-hour-a-day Wall Street trading kicks off",
-    "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day....",
-    "date": "2026-12-07T11:56:44",
-    "source": "BBC BIZ",
-    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/movil-que-compraria-priorizando-bateria-precio-esta-fabricado-xiaomi-tiene-pantalla-1-5k",
-    "title": "El móvil que compraría priorizando batería y precio. Está fabricado por Xiaomi y tiene una pantalla 1,5K",
-    "snippet": "A la hora de comprar un producto, suelo fijarme mucho en la relación calidad-precio. Cuando hace unos años renové mi móvil, lo hice apostando por el Xiaomi 14T por lo mucho que ofrecía a un precio muy contenido. Hoy la d...",
-    "date": "2026-12-07T11:46:20",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/movil-que-compraria-priorizando-bateria-precio-esta-fabricado-xiaomi-tiene-pantalla-1-5k",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.scmp.com/news/hong-kong/politics/article/3377162/hong-kong-luxembourg-eye-closer-ties-wealth-management-green-finance",
-    "title": "Hong Kong, Luxembourg eye closer ties on wealth management, green finance",
-    "snippet": "Hong Kong’s leader has met Luxembourg’s visiting deputy prime minister to exchange views on strengthening bilateral cooperation, with a focus on wealth management and green and digital finance.\nXavier Bettel, Luxembourg’...",
-    "date": "2026-12-07T11:24:32",
-    "source": "SCMP CHINA",
-    "url": "https://www.scmp.com/news/hong-kong/politics/article/3377162/hong-kong-luxembourg-eye-closer-ties-wealth-management-green-finance",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
-    "title": "Entre el trabajo y lo personal, tengo media vida en mi portátil y móvil. Estas son las tres herramientas que uso para protegerlos",
-    "snippet": "Entre mi vida personal y lo que manejo a la hora de trabajar, mis dispositivos están llenos de información importante. Es una mezcla curiosa: tengo guardadas desde fotos de mis sobrinos a facturas o datos bancarios. Siem...",
-    "date": "2026-12-07T11:16:24",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://rpp.pe/1721609",
-    "title": "Precio del dólar Perú y tipo de cambio hoy 07 de diciembre del 2026",
-    "snippet": "En Perú, el tipo de cambio para hoy lunes 07 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú....",
-    "date": "2026-12-07T11:05:39",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-07-de-diciembre-del-2026-noticia-1721609",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=470545",
-    "title": "Maersk celebra 75 años de operaciones en Tailandia",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario La naviera Maersk conmemoró 75 años de operaciones en Tailandia, la compañía remarcó la importancia que\nLa entrada Maersk celebra 75 años de operaciones en Tailandia se publ...",
-    "date": "2026-12-07T11:00:37",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/maersk-celebra-75-anos-de-operaciones-en-tailandia/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
-    "title": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
-    "snippet": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios.\nEn su e...",
-    "date": "2026-12-07T11:00:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "6b1583d8351dff3df30c7a16",
-    "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-    "snippet": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in....",
-    "date": "2026-12-07T11:00:00",
-    "source": "WIRED",
-    "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
-    "title": "Llegan las ofertas en Amazon Echo por Navidad: así son los nuevos precios en la gama de altavoces inteligentes con Alexa",
-    "snippet": "Amazon ha dado comienzo a su campaña de Navidad con la gama Echo de oferta, y hay bastantes modelos a elegir de la actual y anterior generación. Todas las ofertas estarán disponibles hasta el próximo 29 de diciembre, por...",
-    "date": "2026-12-07T10:30:30",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/llegan-ofertas-amazon-echo-navidad-asi-nuevos-precios-gama-altavoces-inteligentes-alexa",
-    "category": "TRIBUTARIO"
   }
 ]
