@@ -1,5 +1,266 @@
 [
   {
+    "id": "6b23f11c2046b3c966f62de3",
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "snippet": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that....",
+    "date": "2026-12-17T18:42:51",
+    "source": "WIRED",
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472564",
+    "title": "Terminal DP World en Lirquén recibe nave Ro-Ro",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario DP World en Lirquén volvió a recibir una nave Ro-Ro (Roll-on/Roll-off), marcando un hito en su\nLa entrada Terminal DP World en Lirquén recibe nave Ro-Ro se publicó primero e...",
+    "date": "2026-12-17T18:30:03",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/terminal-dp-world-en-lirquen-recibe-nave-ro-ro/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200622",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier....",
+    "date": "2026-12-17T18:29:37",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+    "title": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
+    "snippet": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas. Pero en poco más de un año de vida de Switch 2 son ya varias: una de ellas es la edici...",
+    "date": "2026-12-17T18:16:02",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+    "title": "Hacienda ha detectado en su web consultas masivas no autorizadas de nombres y apellidos usando solo el NIF",
+    "snippet": "En plena oleada de ciberataques en España, la Agencia Tributaria ha informado de que alguien consultó de forma masiva nombres y apellidos de contribuyentes en su Sede electrónica.\n\nSegún se indica en el comunicado, el in...",
+    "date": "2026-12-17T18:11:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+    "title": "Samsung revealed some techy kitchen appliances ahead of CES",
+    "snippet": "There's an induction cooktop that automatically detects boiling....",
+    "date": "2026-12-17T18:10:59",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200528",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "snippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores....",
+    "date": "2026-12-17T18:09:35",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472552",
+    "title": "Italia investiga si chatarra israelí enviada al Puerto de Brindisi proviene de edificios destruidos en la Franja de Gaza",
+    "snippet": "Por Redacción PortalPortuario/Agencia Anadolu @PortalPortuario Las autoridades ambientales italianas investigan si la chatarra enviada desde Israel al puerto meridional de\nLa entrada Italia investiga si chatarra israelí ...",
+    "date": "2026-12-17T18:00:18",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/italia-investiga-si-chatarra-israeli-enviada-al-puerto-de-brindisi-proviene-de-edificios-destruidos-en-la-franja-de-gaza/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200536",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "snippet": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China....",
+    "date": "2026-12-17T17:42:57",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472543",
+    "title": "Gobernador de Oruro realizará defensa técnica del Puerto Seco departamental",
+    "snippet": "El gobernador de Oruro, Edgar Sánchez Aguirre, anunció que llevará ante el gobierno de Bolivia una defensa técnica del Puerto\nLa entrada Gobernador de Oruro realizará defensa técnica del Puerto Seco departamental se publ...",
+    "date": "2026-12-17T17:30:44",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/gobernador-de-oruro-realizara-una-defensa-tecnica-del-puerto-seco-departamental/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+    "title": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
+    "snippet": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una de las últimas terapias...",
+    "date": "2026-12-17T17:28:34",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.cnet.com/rss/news/5302820",
+    "title": "YouTube Adds More Premium Perks, Including a Video Queue for TV Apps",
+    "snippet": "The streaming upgrades are rolling out across TVs, Android and iOS devices....",
+    "date": "2026-12-17T17:16:46",
+    "source": "CNET",
+    "url": "https://www.cnet.com/tech/services-and-software/youtube-premium-perks/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seguridad/mejores-sistemas-seguridad-conectados-para-nunca-olvidar-al-bebe-coche",
+    "title": "Los mejores sistemas de seguridad conectados para nunca olvidar al bebé en el coche",
+    "snippet": "A la hora de utilizar el coche es importante que lo acondicionemos si tenemos uno o más bebés, evitando, entre otras muchas cosas, que podamos olvidarnos en un descuido. Para ello, hay accesorios de seguridad o dispositi...",
+    "date": "2026-12-17T17:15:59",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/mejores-sistemas-seguridad-conectados-para-nunca-olvidar-al-bebe-coche",
+    "category": "LEGAL"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472473",
+    "title": "México: Puerto de Seybaplaya busca nuevos negocios portuarios con el desarrollo de astillero",
+    "snippet": "Por Redacción Grupo T21 @GrupoT21 El Puerto de Seybaplaya, Campeche, busca ampliar sus fuentes de negocio mediante la incorporación de\nLa entrada México: Puerto de Seybaplaya busca nuevos negocios portuarios con el desar...",
+    "date": "2026-12-17T17:00:00",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/mexico-puerto-de-seybaplaya-busca-nuevos-negocios-portuarios-con-el-desarrollo-de-astillero/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+    "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+    "snippet": "These things are showing up just about everywhere....",
+    "date": "2026-12-17T16:37:24",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1057694",
+    "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+    "snippet": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. Yo...",
+    "date": "2026-12-17T16:32:31",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/realidad-virtual-aumentada/john-ternus-sabe-arreglar-casi-cualquier-hardware-problema-vision-pro-que-hardware-funciona-perfectamente",
+    "title": "John Ternus sabe arreglar casi cualquier hardware. El problema de las Vision Pro es que el hardware funciona perfectamente",
+    "snippet": "Según ha explicado Mark Gurman en Bloomberg, solo tres de las 269 Apple Store de Estados Unidos permiten recoger unas Vision Pro, y no antes de febrero. Los empleados no esperan reposición de un stock que ya empieza a ag...",
+    "date": "2026-12-17T16:31:56",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/realidad-virtual-aumentada/john-ternus-sabe-arreglar-casi-cualquier-hardware-problema-vision-pro-que-hardware-funciona-perfectamente",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+    "title": "Instinct, Dots y Muse, cara a cara: así son los agentes de IA que quieren hacer los recados por ti",
+    "snippet": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los derivados más prácticos e...",
+    "date": "2026-12-17T16:01:58",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+    "category": "LEGAL"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1058134",
+    "title": "The Halide camera app is now faster at capturing photos",
+    "snippet": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that sk...",
+    "date": "2026-12-17T15:50:56",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://lacamara.pe/?p=105632",
+    "title": "Incremento patrimonial no justificado: las señales que pueden activar una fiscalización de Sunat",
+    "snippet": "El crecimiento del patrimonio personal no representa, por sí mismo, una irregularidad. El problema aparece cuando una persona no puede demostrar de dónde provienen los recursos que le permitieron adquirir bienes, realiza...",
+    "date": "2026-12-17T15:49:51",
+    "source": "LA CÁMARA (CCL)",
+    "url": "https://lacamara.pe/incremento-patrimonial-no-justificado-las-senales-que-pueden-activar-una-fiscalizacion-de-sunat/",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/energia/ana-valdivia-investigadora-oxford-alerta-centros-datos-aragon-tenemos-que-poner-cuestion-cuantos-realmente-necesitamos",
+    "title": "Ana Valdivia, investigadora de Oxford, alerta sobre los centros de datos de Aragón: \"Tenemos que poner en cuestión cuántos realmente necesitamos\"",
+    "snippet": "La inteligencia artificial tiene una dirección física. Son enormes edificios, plagados de servidores que se alimentan vorazmente de electricidad y consumen agua para sus sistemas de refrigeración. Tanto que su crecimient...",
+    "date": "2026-12-17T15:41:26",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/energia/ana-valdivia-investigadora-oxford-alerta-centros-datos-aragon-tenemos-que-poner-cuestion-cuantos-realmente-necesitamos",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/movilidad/ave-madrid-andalucia-reabre-primera-incidencia-tren-renfe-para-cerca-adamuz-averia",
+    "title": "El AVE Madrid-Andalucía reabre con una primera incidencia: un tren de Renfe para cerca de Adamuz por una avería",
+    "snippet": "La alta velocidad entre Madrid y Andalucía ha registrado este jueves su primera incidencia, justo el día en el que la línea volvía a operar. Uno de los primeros trenes de Renfe que salieron de Madrid hacia Sevilla tuvo q...",
+    "date": "2026-12-17T15:37:37",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/movilidad/ave-madrid-andalucia-reabre-primera-incidencia-tren-renfe-para-cerca-adamuz-averia",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+    "title": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos",
+    "snippet": "En la tira, una amiga de internet del protagonista propone cocinar juntos delicias turcas si algún día se conocen en persona. Muchas viñetas después, quien insiste al protagonista con cocinarlas es una inteligencia artif...",
+    "date": "2026-12-17T15:32:05",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://lacamara.pe/?p=105637",
+    "title": "Precio del dólar en Perú hoy, 17 de diciembre de 2026",
+    "snippet": "De acuerdo con la Superintendencia Nacional de Aduanas y de Administración Tributaria (Sunat), el tipo de cambio oficial de este jueves 17 de diciembre a las 10:02 a. m. se sitúa en S/3.473 para la compra y S/3.480 para ...",
+    "date": "2026-12-17T15:03:57",
+    "source": "LA CÁMARA (CCL)",
+    "url": "https://lacamara.pe/precio-del-dolar-en-peru-hoy-17-de-diciembre-de-2026/",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/opinion/alguien-deberia-poner-limites-a-bloqueos-laliga-problema-quien-jueces-no-hacen",
+    "title": "Alguien debería poner límites a los bloqueos de LaLiga, el problema es quién si los jueces no lo hacen",
+    "snippet": "Supongo que no soy el único que se indigna al ver cada fin de semana el apagón arbitrario de trozos enteros de internet en España, pero lo que más me sorprende y me parece mucho más grave es que esté ocurriendo con el re...",
+    "date": "2026-12-17T15:00:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/opinion/alguien-deberia-poner-limites-a-bloqueos-laliga-problema-quien-jueces-no-hacen",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/movilidad/stellantis-tiene-coches-vender-estados-unidos-que-va-a-parar-sus-nueve-fabricas-norteamerica",
+    "title": "Stellantis tiene tantos coches sin vender en Estados Unidos que va a parar sus nueve fábricas de Norteamérica",
+    "snippet": "Stellantis va a detener temporalmente la producción en sus nueve plantas de ensamblaje de Norteamérica durante el primer trimestre de 2027. El objetivo es reducir los coches que se acumulan en los concesionarios. Hay cua...",
+    "date": "2026-12-17T14:51:15",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/movilidad/stellantis-tiene-coches-vender-estados-unidos-que-va-a-parar-sus-nueve-fabricas-norteamerica",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200349",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "snippet": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action....",
+    "date": "2026-12-17T14:30:22",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
+    "title": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
+    "snippet": "Cuando llega un bebé a casa, la ilusión es enorme, pero los cajones se llenan enseguida de bodis repetidos, peluches que nadie usa y regalos tan bonitos como poco prácticos. Lo que unos padres primerizos agradecen de ver...",
+    "date": "2026-12-17T14:16:01",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://rpp.pe/1723182",
+    "title": "Petroperú logra financiamiento de hasta US$ 2 000 millones de la banca internacional para recuperar su capacidad operativa",
+    "snippet": "La operación estructurada por ProInversión permitirá fortalecer la liquidez de la petrolera estatal y cancelar un préstamo puente de US$ 475 millones desembolsado en septiembre....",
+    "date": "2026-12-17T13:53:16",
+    "source": "RPP ECON",
+    "url": "https://rpp.pe/economia/economia/petroperu-logra-financiamiento-de-hasta-us-2000-millones-de-la-banca-internacional-para-recuperar-su-capacidad-operativa-noticia-1723182",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://www.xataka.com/seleccion/400-euros-descuento-este-portatil-lg-windows-11-pesa-poco-tiene-muy-buena-bateria-esta-oferta-super-tecnoprecios",
     "title": "400 euros de descuento en este portátil LG con Windows 11. Pesa poco, tiene muy buena batería y está de oferta en los Súper Tecnoprecios",
     "snippet": "Tras un Black Friday cargado de ofertas y varias campañas posteriores a sus espaldas, El Corte Inglés da comienzo a unos nuevos Súper Tecnoprecios que estarán disponibles hasta el próximo 20 de diciembre. Si buscamos un ...",
@@ -76,6 +337,15 @@
     "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
     "snippet": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de nue...",
     "date": "2026-12-17T12:55:33",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+    "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Tiene trampa",
+    "snippet": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de nue...",
+    "date": "2026-12-17T12:55:00",
     "source": "XATAKA",
     "url": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
     "category": "MERCADO"
@@ -330,6 +600,15 @@
     "date": "2026-12-17T04:00:47",
     "source": "PORTAL PORTUARIO",
     "url": "https://portalportuario.cl/north-sea-port-monitoriza-paso-de-drones-sobre-el-recinto-en-tiempo-real/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "CBMitAFBVV95cUxQc0VUcC1LcVp5Q0tLT1ZVaWJkSlZNN0N2Ry1FQXZaRlkyZ1VEUDQzVDR4QTI1aTFKSmxpTDVwVDJzLUJWUUs5TU1kSTFmZnNHS1cwNktBVTBWV1FnNGltUExzbEtkTDFSVHZNeG5US2piODdlTVZyelBkZmVGUVpFQmZTcDFQeEFZUDVyc0o4Nl9tbVpVanduTm94aVg1dlBmR2RoWkx4WEZJUmlXcDJTQVcyVlA",
+    "title": "Indecopi: un ahorro de 117 millones significó eliminación de barreras burocráticas en diversos sectores del país - tvperu.gob.pe",
+    "snippet": "Indecopi: un ahorro de 117 millones significó eliminación de barreras burocráticas en diversos sectores del país  tvperu.gob.pe...",
+    "date": "2026-12-17T03:30:00",
+    "source": "INDECOPI",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0VUcC1LcVp5Q0tLT1ZVaWJkSlZNN0N2Ry1FQXZaRlkyZ1VEUDQzVDR4QTI1aTFKSmxpTDVwVDJzLUJWUUs5TU1kSTFmZnNHS1cwNktBVTBWV1FnNGltUExzbEtkTDFSVHZNeG5US2piODdlTVZyelBkZmVGUVpFQmZTcDFQeEFZUDVyc0o4Nl9tbVpVanduTm94aVg1dlBmR2RoWkx4WEZJUmlXcDJTQVcyVlA?oc=5",
     "category": "MERCADO"
   },
   {
@@ -1069,284 +1348,5 @@
     "source": "BBC BIZ",
     "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
     "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=472079",
-    "title": "Canadá: Glovis Noble realizará escala inaugural a Puerto de Vancouver",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El autero Glovis Noble, lanzado e incorporado a la flota de Hyundai Glovis en noviembre de\nLa entrada Canadá: Glovis Noble realizará escala inaugural a Puerto de Vancouver s...",
-    "date": "2026-12-16T00:00:04",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/canada-glovis-noble-realizara-escala-inaugural-a-puerto-de-vancouver/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=472178",
-    "title": "Buque es impactado por dron mientras cargaba combustible cerca del puerto petrolero iraquí de Basora",
-    "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario Un dron impactó contra un buque cisterna mientras cargaba combustible cerca del puerto petrolero iraquí\nLa entrada Buque es impactado por dron mientras carga...",
-    "date": "2026-12-15T23:30:18",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/buque-es-impactado-por-dron-mientras-cargaba-combustible-cerca-del-puerto-iraqui-de-basora/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "CBMivwFBVV95cUxPRzF4YW9nMWNLaWRacjBNODVfVGV4U2taUEpOREx0YmJrd0dtZ2VOcnNjYzNnTXcxeWxxcTF2NFItX2dzWmNpNGxiVVU4bnhZU3JNc0xqLVpKcXFEN29oUjhDQ1ExZ0NDN3EyeEZEUncyTmdneWFJMkMtZkV4aE9IRFRrbXJDd195eGpNS0l1UnVBa0tWbFFuZzF3alUyQkh0bXRmczIyZUpMMTFPTEY0bDlVY0lMV21XQndaSGFsSQ",
-    "title": "Indecopi alerta sobre retiro y destrucción de lote de azatioprina por riesgo para la salud - tvperu.gob.pe",
-    "snippet": "Indecopi alerta sobre retiro y destrucción de lote de azatioprina por riesgo para la salud  tvperu.gob.pe...",
-    "date": "2026-12-15T22:46:30",
-    "source": "INDECOPI",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRzF4YW9nMWNLaWRacjBNODVfVGV4U2taUEpOREx0YmJrd0dtZ2VOcnNjYzNnTXcxeWxxcTF2NFItX2dzWmNpNGxiVVU4bnhZU3JNc0xqLVpKcXFEN29oUjhDQ1ExZ0NDN3EyeEZEUncyTmdneWFJMkMtZkV4aE9IRFRrbXJDd195eGpNS0l1UnVBa0tWbFFuZzF3alUyQkh0bXRmczIyZUpMMTFPTEY0bDlVY0lMV21XQndaSGFsSQ?oc=5",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-    "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-    "snippet": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8....",
-    "date": "2026-12-15T22:36:34",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-    "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
-    "snippet": "Si hemos seguido de cerca los avances de la robótica en los últimos años, probablemente hayamos visto alguna demostración que nos haya hecho pensar que estas máquinas están cada vez más cerca de incorporarse a nuestra vi...",
-    "date": "2026-12-15T22:01:59",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.cnet.com/rss/news/5300338",
-    "title": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
-    "snippet": "Some of the bugs patched could allow a malicious actor to take control of your data....",
-    "date": "2026-12-15T21:59:26",
-    "source": "CNET",
-    "url": "https://www.cnet.com/tech/services-and-software/apple-ios-27-3-iphone-bug-patches/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=105579",
-    "title": "Campaña navideña 2026: cuatro claves tecnológicas para afrontar el aumento de las ventas",
-    "snippet": "Campañas comerciales como el Cyber Wow y el Black Friday dinamizan las ventas y anticipan una de las temporadas de mayor actividad para el comercio: Navidad y Año Nuevo. Sin embargo, el incremento de las transacciones ta...",
-    "date": "2026-12-15T21:55:16",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/campana-navidena-2026-cuatro-claves-tecnologicas-para-afrontar-el-aumento-de-las-ventas/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "CBMiugFBVV95cUxPbXZXMGpXT05YNnkwc3ZpMkpBTVREQkNTZGVma3MyQjdmNUpxSXZsaVRZU2lYV2hBbXdDU25JRktMNWJiU0FRaGhwTVZiV0hFbm5CUmNRZ01Wb0FSMHlDZ1RUZWFIc1pHM1dkVWVmSGQtandHY3Z3LURoZEc3cjI4dHFVNl9kNGJVZDIxYmFvUjAyMzFVcVFnSEtHRXRlbEdjTG1QWDhldlBiQVhHX1d3dlptc0wtNUF3Nnc",
-    "title": "Indecopi: Fallo sobre alimentos en salas de cine no cambia las reglas del mercado - tvperu.gob.pe",
-    "snippet": "Indecopi: Fallo sobre alimentos en salas de cine no cambia las reglas del mercado  tvperu.gob.pe...",
-    "date": "2026-12-15T21:44:00",
-    "source": "INDECOPI",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXZXMGpXT05YNnkwc3ZpMkpBTVREQkNTZGVma3MyQjdmNUpxSXZsaVRZU2lYV2hBbXdDU25JRktMNWJiU0FRaGhwTVZiV0hFbm5CUmNRZ01Wb0FSMHlDZ1RUZWFIc1pHM1dkVWVmSGQtandHY3Z3LURoZEc3cjI4dHFVNl9kNGJVZDIxYmFvUjAyMzFVcVFnSEtHRXRlbEdjTG1QWDhldlBiQVhHX1d3dlptc0wtNUF3Nnc?oc=5",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3199070",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "snippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model....",
-    "date": "2026-12-15T21:34:10",
-    "source": "TECHCRUNCH",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://rpp.pe/1722942",
-    "title": "Chinecas pasa a manos de Proinversión para impulsar su ejecución tras décadas de espera: megaproyecto busca irrigar 121 mil hectáreas agrícolas",
-    "snippet": "Proinversión espera lanzar a inicios del 2028 el concurso de licitación del megaproyecto que apunta a convertir a Áncash en un nuevo polo agroexportador y generar 160 mil empleos directos. Su desarrollo también está vinc...",
-    "date": "2026-12-15T21:20:49",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/chinecas-pasa-a-manos-de-proinversion-para-impulsar-su-ejecucion-tras-decadas-de-espera-megaproyecto-busca-irrigar-121-mil-hectareas-agricolas-noticia-1722942",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-    "title": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
-    "snippet": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin, aquel dispositivo que proyectaba información sobre la...",
-    "date": "2026-12-15T21:02:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
-    "title": "La CNMC lanza su comparador de tarifas eléctricas para móviles: así puedes saber si estás pagando de más por la luz y el gas",
-    "snippet": "Cambiar de comercializadora de luz y gas puede parecer una tarea muy complicada. A veces por pereza, a veces por desconocimiento, nos resistimos a modificar la tarifa y no siempre lo que pagamos es lo más económico.\n\nPar...",
-    "date": "2026-12-15T20:32:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1056431",
-    "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-    "snippet": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to i...",
-    "date": "2026-12-15T20:30:00",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=105553",
-    "title": "Detracciones: qué deben revisar las empresas antes del cierre tributario 2026",
-    "snippet": "Las empresas que utilizan los fondos de sus cuentas de detracciones para pagar el Impuesto General a las Ventas (IGV) deben verificar si mantienen deudas tributarias exigibles antes de programar sus obligaciones. Desde e...",
-    "date": "2026-12-15T20:22:53",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/detracciones-que-deben-revisar-las-empresas-antes-del-cierre-tributario-2026/",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-    "title": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
-    "snippet": "En los últimos días hemos hablado de tarjetas robadas, de aerolíneas con datos en manos de terceros y de ministerios desconectados de urgencia. Es normal sentirse inseguro si la ciberseguridad jamás estuvo, por volumen, ...",
-    "date": "2026-12-15T20:01:53",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=105550",
-    "title": "Metropolitano tendrá 672 nuevos buses y renovará sus estaciones y paraderos",
-    "snippet": "La Autoridad de Transporte Urbano para Lima y Callao (ATU) anunció que la adenda estructural del Metropolitano ya está lista para su firma, luego de un año de trabajo técnico y negociaciones con los concesionarios. LEA T...",
-    "date": "2026-12-15T19:34:23",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/metropolitano-tendra-672-nuevos-buses-y-renovara-sus-estaciones-y-paraderos/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1056874",
-    "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-    "snippet": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer i...",
-    "date": "2026-12-15T19:33:05",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/",
-    "title": "Which Android phones are most similar to the Motorola Signature 27?",
-    "snippet": "Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?...",
-    "date": "2026-12-15T19:30:00",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1056533",
-    "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-    "snippet": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific...",
-    "date": "2026-12-15T19:04:36",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-    "title": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
-    "snippet": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de ampliación, debido a los malabares...",
-    "date": "2026-12-15T18:45:57",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.cnet.com/rss/news/5299713",
-    "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
-    "snippet": "The new beta feature lets you create stylized home screen widgets in a snap....",
-    "date": "2026-12-15T18:40:59",
-    "source": "CNET",
-    "url": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-    "title": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
-    "snippet": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa de incumplir sus propios plazos. ...",
-    "date": "2026-12-15T18:31:56",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-    "title": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
-    "snippet": "Tras conocerse el ciberataque a la infraestructura de Redsys, en el que al menos unas 500.000 tarjetas bancarias habrían quedado potencialmente expuestas, los bancos se han puesto las pilas informando a sus clientes sobr...",
-    "date": "2026-12-15T18:04:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/",
-    "title": "Why you should never ignore updates on your iOS device",
-    "snippet": "We get it. Not being able to use your iPhone for an unspecified number of minutes is annoying, but updates often mean security fixes with little downside....",
-    "date": "2026-12-15T18:00:00",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-    "title": "Hasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"",
-    "snippet": "La nueva actualización del sistema operativo del iPhone, iOS 27.3, estrena en la app Salud una pestaña llamada Longevidad y, dentro, una cifra: tu \"edad biológica\". Para llegar a ella, el Apple Watch cruza tus patrones d...",
-    "date": "2026-12-15T17:31:57",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
-    "title": "Proton VPN recurre a la justicia los bloqueos de LaLiga y el juez le responde que los acate aunque \"puedan contener errores\"",
-    "snippet": "El pulso entre LaLiga y Proton VPN ha entrado en una nueva fase después de que, el pasado 9 de diciembre, un juzgado de Córdoba dictara una providencia en la que exige a Proton que cumpla ya la orden de bloqueo de las UR...",
-    "date": "2026-12-15T17:22:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
-    "title": "La \"borrasca más potente\" llega a España este fin de semana: frío polar, lluvias intensas y hasta 30 cm de nieve en la montaña",
-    "snippet": "Vienen días duros. Por un lado, España sufrirá el sábado 19 de diciembre \"la borrasca más potente\", según Meteored. Por el otro, la nieve tiene otros planes. Según los modelos, el sábado será un día de lluvia y viento, p...",
-    "date": "2026-12-15T17:13:32",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://rpp.pe/1722880",
-    "title": "Economía peruana registró su peor crecimiento del año en octubre: minería fue el principal lastre y El Niño agravó la pesca y el agro",
-    "snippet": "La actividad económica del país creció apenas 1,58% en octubre, su menor avance del 2026. Fueron cuatro los sectores que arrojaron cifras negativas: minería, agropecuario, pesca y manufactura....",
-    "date": "2026-12-15T17:00:33",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/economia-peruana-registro-su-peor-crecimiento-del-ano-en-octubre-mineria-fue-el-principal-lastre-y-el-nino-agravo-la-pesca-y-el-agro-noticia-1722880",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-    "title": "La última actualización de iOS viene con una sorpresa: desbloqueo facial con la cámara, para el iPhone Duo",
-    "snippet": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva app de Salud con la pes...",
-    "date": "2026-12-15T17:00:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-    "title": "Los mejores chollos en Amazon hoy, 15 de diciembre: descuentos de más del 60%",
-    "snippet": "La semana previa a la Navidad sigue repleta de chollos en Amazon que llegan a tiempo para Nochebuena. Estas son las mejores ofertas disponibles hoy, martes 15 de diciembre.\n\n\n \n  \n       \n     \n \n \n  \n      \n         \n  ...",
-    "date": "2026-12-15T16:45:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://lacamara.pe/?p=105533",
-    "title": "Precio del dólar en Perú hoy, 15 de diciembre de 2026",
-    "snippet": "De acuerdo con la Superintendencia Nacional de Aduanas y de Administración Tributaria (Sunat), el tipo de cambio oficial de este martes 15 de diciembre a las 11:41 a. m. se sitúa en S/3.464 para la compra y S/3.474 para ...",
-    "date": "2026-12-15T16:42:18",
-    "source": "LA CÁMARA (CCL)",
-    "url": "https://lacamara.pe/precio-del-dolar-en-peru-hoy-15-de-diciembre-de-2026/",
-    "category": "TRIBUTARIO"
   }
 ]
