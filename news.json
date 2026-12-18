@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3200444",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "snippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026....",
+    "date": "2026-12-18T01:02:00",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472529",
+    "title": "Seis rescatados tras incendio en oficina de la Corporación Naviera de India",
+    "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario Seis personas fueron rescatadas este jueves tras desatarse un incendio en la oficina de Calcuta\nLa entrada Seis rescatados tras incendio en oficina de la Cor...",
+    "date": "2026-12-18T01:00:57",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/seis-rescatados-tras-incendio-en-oficina-de-la-corporacion-naviera-de-india/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#0",
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "snippet": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?...",
+    "date": "2026-12-18T00:02:50",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1058863",
+    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+    "snippet": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee...",
+    "date": "2026-12-17T23:52:44",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472454",
+    "title": "GPA encarga cuatro grúas Konecranes de barco a tierra para Puerto de Savannah",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario Georgia Ports Authority encargó cuatro grúas de muelle (STS) de Konecranes para reforzar su capacidad de\nLa entrada GPA encarga cuatro grúas Konecranes de barco a tierra par...",
+    "date": "2026-12-17T23:30:55",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/gpa-encarga-cuatro-gruas-konecranes-de-barco-a-tierra-para-puerto-de-savannah/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://www.theverge.com/?p=1058778",
+    "title": "Netflix will stream the World Cup in 2030 and 2034",
+    "snippet": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o...",
+    "date": "2026-12-17T23:04:20",
+    "source": "THE VERGE",
+    "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=472535",
+    "title": "Puerto de Santander aprueba inversión de USD 11,7 millones para electrificar sus muelles",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Consejo de Administración de la Autoridad Portuaria de Santander aprobó una inversión de 11,7 millones\nLa entrada Puerto de Santander aprueba inversión de USD 11,7 millon...",
+    "date": "2026-12-17T23:00:20",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/puerto-de-santander-aprueba-inversion-de-usd-117-millones-para-electrificar-sus-muelles/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://techcrunch.com/?p=3200742",
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "snippet": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area....",
+    "date": "2026-12-17T22:55:45",
+    "source": "TECHCRUNCH",
+    "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+    "category": "TRIBUTARIO"
+  },
+  {
     "id": "https://rpp.pe/1723284",
     "title": "Cálidda empezará a conectar 20 mil hogares con gas natural a fines de 2028: Cusco, Puno y Huancavelica, las regiones que abrirán el camino",
     "snippet": "Martín Mejía, director general de Cálidda, señaló que la instalación interna costará más de S/1,000 por vivienda....",
@@ -1276,77 +1348,5 @@
     "source": "XATAKA",
     "url": "https://www.xataka.com/seleccion/liquidacion-amazon-todos-estos-iphone-reacondicionados-525-euros",
     "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=472299",
-    "title": "EPI y subsecretario de Transportes analizan desafíos del Puerto de Iquique",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El subsecretario de Transportes y Telecomunicaciones del Gobierno de Chile, Martín Mackenna, sostuvo un encuentro con\nLa entrada EPI y subsecretario de Transportes analizan ...",
-    "date": "2026-12-16T15:30:51",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/epi-y-subsecretario-de-transportes-analizan-desafios-del-puerto-de-iquique/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones",
-    "title": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\"",
-    "snippet": "El Parlamento Europeo quiere que algunos coches con motor de gasolina o diésel cuenten como \"cero emisiones\" a partir de 2030. Esta nueva categoría de vehículos tiene nombre: VEEF (Vehicles running Exclusively on Eligibl...",
-    "date": "2026-12-16T15:19:00",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://rpp.pe/1723041",
-    "title": "Productos de belleza falsificados mueven S/1.600 millones en Perú: shampoos, perfumes y maquillaje son los más adulterados",
-    "snippet": "La comercialización ilegal de productos de belleza e higiene personal equivale al 15% del mercado formal de esta industria, advierte la Cámara de Comercio de Lima....",
-    "date": "2026-12-16T15:16:45",
-    "source": "RPP ECON",
-    "url": "https://rpp.pe/economia/economia/productos-de-belleza-falsificados-mueven-s-1600-millones-en-peru-shampoos-perfumes-y-maquillaje-son-los-mas-adulterados-noticia-1723041",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seleccion/real-madrid-copa-rey-atletico-madrid-laliga-disney-todo-movistar-plus-12-99-euros-al-mes-permanencia",
-    "title": "El Real Madrid en Copa del Rey, el Atlético de Madrid en LaLiga y Disney+: todo en Movistar Plus por 12,99 euros al mes sin permanencia",
-    "snippet": "Ya lo contaba ayer mi compañera Laura: Movistar Plus acaba de estrenar un nuevo Plan Libre que incluye Disney+. Es una opción muy interesante si te interesan las dos plataformas, puesto que, aunque se ven por separado, s...",
-    "date": "2026-12-16T15:15:58",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seleccion/real-madrid-copa-rey-atletico-madrid-laliga-disney-todo-movistar-plus-12-99-euros-al-mes-permanencia",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1057419",
-    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-    "snippet": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a...",
-    "date": "2026-12-16T15:09:30",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/empresas-y-economia/apple-era-todo-mundo-ahora-cada-gobierno-esta-consiguiendo-suya",
-    "title": "Apple era la misma en todo el mundo. Ahora cada gobierno está consiguiendo la suya",
-    "snippet": "Comprar un iPhone en Tokio, en San Francisco o en Valencia daba prácticamente igual. Podían cambiaban las bandas de radio, el adaptador de carga (cuando venía en la caja) o el obturador de la cámara, que en Japón suena s...",
-    "date": "2026-12-16T15:01:56",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/empresas-y-economia/apple-era-todo-mundo-ahora-cada-gobierno-esta-consiguiendo-suya",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=472269",
-    "title": "Buques son atacados con drones en aguas territoriales de Irak",
-    "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario Dos buques cisterna extranjeros fueron blanco de ataques con drones en aguas territoriales de Irak,\nLa entrada Buques son atacados con drones en aguas territ...",
-    "date": "2026-12-16T15:00:15",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/buques-son-atacados-con-drones-en-aguas-territoriales-de-irak/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1057430",
-    "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-    "snippet": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Pa...",
-    "date": "2026-12-16T14:59:53",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-    "category": "MERCADO"
   }
 ]
