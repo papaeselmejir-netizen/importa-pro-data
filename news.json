@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+    "title": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+    "snippet": "Red.es, la empresa pública dependiente de la secretaría de Estado de Digitalización e IA y responsable, entre otras cosas, de los dominios de la web \".es\" ha confirmado en las últimas horas un acceso no autorizado. Según...",
+    "date": "2026-12-20T07:02:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+    "title": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+    "snippet": "En España tenemos sol, tenemos viento y tenemos el calor del subsuelo. Canarias está realizando avances muy significativos en la exploración de sus recursos geotérmicos, una tecnología que aprovecha las altas temperatura...",
+    "date": "2026-12-20T07:01:10",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+    "category": "LEGAL"
+  },
+  {
     "id": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
     "title": "How Hong Kong can play a vital role in China’s reunification project",
     "snippet": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of nat...",
@@ -1330,23 +1348,5 @@
     "source": "BBC BIZ",
     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
     "category": "MERCADO"
-  },
-  {
-    "id": "https://www.theverge.com/?p=1058778",
-    "title": "Netflix will stream the World Cup in 2030 and 2034",
-    "snippet": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o...",
-    "date": "2026-12-17T23:04:20",
-    "source": "THE VERGE",
-    "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=472535",
-    "title": "Puerto de Santander aprueba inversión de USD 11,7 millones para electrificar sus muelles",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Consejo de Administración de la Autoridad Portuaria de Santander aprobó una inversión de 11,7 millones\nLa entrada Puerto de Santander aprueba inversión de USD 11,7 millon...",
-    "date": "2026-12-17T23:00:20",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/puerto-de-santander-aprueba-inversion-de-usd-117-millones-para-electrificar-sus-muelles/",
-    "category": "LOGÍSTICA"
   }
 ]
