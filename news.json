@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+    "title": "WhatsApp cambia el cifrado de sus mensajes para una amenaza que aún no existe: el ordenador cuántico",
+    "snippet": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección p...",
+    "date": "2026-12-27T08:00:27",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/musica/tres-anos-antes-ipod-reproductor-mp3-puso-pie-guerra-a-industria-musical-rio-pmp300",
+    "title": "Tres años antes del iPod, un reproductor de MP3 puso en pie de guerra a la industria musical: el Rio PMP300",
+    "snippet": "En la actualidad, el consumo de música se produce principalmente a través de plataformas de streaming. Si queremos escuchar una canción o un álbum, simplemente tenemos que entrar a una app como Spotify, buscar su nombre ...",
+    "date": "2026-12-27T07:00:28",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/musica/tres-anos-antes-ipod-reproductor-mp3-puso-pie-guerra-a-industria-musical-rio-pmp300",
+    "category": "TRIBUTARIO"
+  },
+  {
     "id": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
     "title": "How to block apps from using mobile data on your Android phone",
     "snippet": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely....",
@@ -297,6 +315,15 @@
     "category": "TRIBUTARIO"
   },
   {
+    "id": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+    "title": "Ya es oficial: mientras Aragón se llena de centros de datos, Barcelona los frena un año para decidir dónde le caben",
+    "snippet": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni t...",
+    "date": "2026-12-26T13:30:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+    "category": "TRIBUTARIO"
+  },
+  {
     "id": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
     "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
     "snippet": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientr...",
@@ -371,6 +398,15 @@
   {
     "id": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
     "title": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+    "snippet": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el av...",
+    "date": "2026-12-26T07:33:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+    "title": "Si eres cliente de Iberia o Ikea, ojo en Navidad: ambos ciberataques han dejado datos personales expuestos",
     "snippet": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el av...",
     "date": "2026-12-26T07:33:00",
     "source": "XATAKA",
@@ -936,6 +972,15 @@
     "category": "MERCADO"
   },
   {
+    "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#1",
+    "title": "US and China agree to extend trade truce by six months",
+    "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing....",
+    "date": "2026-12-24T14:25:11",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://portalportuario.cl/?p=473789",
     "title": "Continúan ataques con drones a petroleros cerca del puerto iraquí de Basora",
     "snippet": "Por Redacción PortalPortuario/Agencia Reuters @PortalPortuario Continúan los ataques a petroleros luego que se reportará que otras tres unidades fueron alcanzados\nLa entrada Continúan ataques con drones a petroleros cerc...",
@@ -1123,95 +1168,5 @@
     "source": "XATAKA",
     "url": "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
     "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/medicina-y-salud/andalucia-publica-orden-para-regular-uso-mascarillas-hospitales-residencias-a-partir-hoy",
-    "title": "Andalucía publica una orden para regular el uso de mascarillas en hospitales y residencias a partir de hoy",
-    "snippet": "A partir de este 24 de diciembre, Andalucía cuenta con un nuevo marco legal para recuperar la obligatoriedad de la mascarilla en los hospitales, centros de salud y residencias, tanto públicas como privadas, ante el repun...",
-    "date": "2026-12-24T08:10:12",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/medicina-y-salud/andalucia-publica-orden-para-regular-uso-mascarillas-hospitales-residencias-a-partir-hoy",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473719",
-    "title": "España: Puerto de Barcelona nombrará a nueva directora de seguridad corporativa",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Barcelona nombrará a Montserrat Estruch como nueva directora de seguridad corporativa, cargo que\nLa entrada España: Puerto de Barcelona nombrará a nueva directo...",
-    "date": "2026-12-24T08:00:48",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/espana-puerto-de-barcelona-nombrara-a-nueva-directora-de-seguridad-corporativa/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-    "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-    "snippet": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection....",
-    "date": "2026-12-24T07:53:55",
-    "source": "ENGADGET",
-    "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473689",
-    "title": "Italia: Puerto de Ancona abre plazo de licitación para primeras terminales",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Ancona abrió oficialmente el plazo de licitación para las primeras terminales de sus\nLa entrada Italia: Puerto de Ancona abre plazo de licitación para primeras ...",
-    "date": "2026-12-24T06:00:43",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/italia-puerto-de-ancona-abre-plazo-de-licitacion-para-primeras-terminales/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#0",
-    "title": "US and China agree to extend trade truce by six months",
-    "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing....",
-    "date": "2026-12-24T04:50:47",
-    "source": "BBC BIZ",
-    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473716",
-    "title": "Italia: Puerto de Ancona firma contrato para recortar Muelle Norte",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Ancona firmó el contrato para el diseño ejecutivo y las obras adjudicadas a\nLa entrada Italia: Puerto de Ancona firma contrato para recortar Muelle Norte se pub...",
-    "date": "2026-12-24T04:00:25",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/italia-puerto-de-ancona-firma-contrato-para-recortar-muelle-norte/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473744",
-    "title": "Grande Houston descarga 700 vehículos en primera visita a Puerto de Ferrol",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario La Autoridad Portuaria de Ferrol-San Cibrao dio un nuevo paso en la estrategia de diversificación de\nLa entrada Grande Houston descarga 700 vehículos en primera visita a Pue...",
-    "date": "2026-12-24T02:59:30",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/grande-houston-descarga-700-vehiculos-en-primera-visita-a-puerto-de-ferrol/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "CBMiugFBVV95cUxNS2xhS2N3RDU3M095VEVqTTdHd3hLd2d6cVhlQ0pYbkc4YW1MRlc1SjdFbldrbE4tR3JFeTZfMTkzQTFlOUhFWFFuUWRSNC1IXzFFajNaT1FPckQyVmE4OHNUVzNVenNOUFFmMEd6N0ZCc0w3cVloYjVwSHB2NEUtbE9QR09MdDVrQkdXazBwYVlfTHctTF9Bdk9ia1dDX19QTWlma1VEdGNqQTgzMXRlckxLbzhkeEtFMUE",
-    "title": "Minsa entrega 100 computadoras para mejorar la atención de pacientes con tuberculosis en Lima y Callao - tvperu.gob.pe",
-    "snippet": "Minsa entrega 100 computadoras para mejorar la atención de pacientes con tuberculosis en Lima y Callao  tvperu.gob.pe...",
-    "date": "2026-12-24T02:52:00",
-    "source": "INDECOPI",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2xhS2N3RDU3M095VEVqTTdHd3hLd2d6cVhlQ0pYbkc4YW1MRlc1SjdFbldrbE4tR3JFeTZfMTkzQTFlOUhFWFFuUWRSNC1IXzFFajNaT1FPckQyVmE4OHNUVzNVenNOUFFmMEd6N0ZCc0w3cVloYjVwSHB2NEUtbE9QR09MdDVrQkdXazBwYVlfTHctTF9Bdk9ia1dDX19QTWlma1VEdGNqQTgzMXRlckxLbzhkeEtFMUE?oc=5",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "CBMiwwFBVV95cUxOaTZrVHJxWFFFUzlFV2xVVkhDVlJZalFteWwxXzVEWS1fb3JYb2dzdGJUbXgwVkN0MkVYRlM2cFpuRkZ4dloxQjlCamhPbk0yN1RGcWZFTnRjd0RQTEI0QTRlWUJLY2N4YW1FU3o2SVJtQ0t3VjR6azVkR2tyY1hvWmJPdnh6RzF6clh6aUdwOFBGQVQxMkUwVC1malY1OWFDM3FvRkM5YW9QZkFIM3N2a2hydWJVNm9HSngzaVIxbDJtSjA",
-    "title": "Tragedia en Puno: equipo USAR de la FAP se integra a labores de búsqueda y rescate - tvperu.gob.pe",
-    "snippet": "Tragedia en Puno: equipo USAR de la FAP se integra a labores de búsqueda y rescate  tvperu.gob.pe...",
-    "date": "2026-12-24T02:52:00",
-    "source": "INDECOPI",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTZrVHJxWFFFUzlFV2xVVkhDVlJZalFteWwxXzVEWS1fb3JYb2dzdGJUbXgwVkN0MkVYRlM2cFpuRkZ4dloxQjlCamhPbk0yN1RGcWZFTnRjd0RQTEI0QTRlWUJLY2N4YW1FU3o2SVJtQ0t3VjR6azVkR2tyY1hvWmJPdnh6RzF6clh6aUdwOFBGQVQxMkUwVC1malY1OWFDM3FvRkM5YW9QZkFIM3N2a2hydWJVNm9HSngzaVIxbDJtSjA?oc=5",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473603",
-    "title": "Maersk traslada a clientes nuevos recargos portuarios implementados en Reino Unido",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario Diversos puertos del Reino Unido implementarán nuevos cargos por contenedor tanto para operaciones de exportación como\nLa entrada Maersk traslada a clientes nuevos recargos ...",
-    "date": "2026-12-24T02:30:04",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/maersk-traslada-a-clientes-nuevos-recargos-portuarios-implementados-en-reino-unido/",
-    "category": "LOGÍSTICA"
   }
 ]
