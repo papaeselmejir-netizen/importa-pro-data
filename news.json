@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang....",
+    "date": "2026-12-28T03:37:58",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+    "title": "The purpose of the four colored dots button on your Samsung remote",
+    "snippet": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV....",
+    "date": "2026-12-28T02:15:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners",
+    "title": "Hong Kong must fix its culture of complacency, cheating and cutting corners",
+    "snippet": "Hong Kong Chief Executive John Lee Ka-chiu has concluded the final duty visit of his first term in office. Chinese President Xi Jinping has “fully affirmed” his administration’s work. For the people of Hong Kong, it is c...",
+    "date": "2026-12-28T01:30:07",
+    "source": "SCMP CHINA",
+    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+    "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+    "snippet": "Despite having the hardware capabilities, the S24 isn't getting several of the new features....",
+    "date": "2026-12-28T01:30:00",
+    "source": "ENGADGET",
+    "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+    "category": "MERCADO"
+  },
+  {
     "id": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
     "title": "5 creative ways to use iOS Shortcuts on your iPhone",
     "snippet": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use....",
@@ -189,6 +225,15 @@
     "category": "MERCADO"
   },
   {
+    "id": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+    "title": "China está fabricando tantos diamantes que ha roto su mayor regla: han dejado de ser escasos y exclusivos",
+    "snippet": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es...",
+    "date": "2026-12-27T15:30:00",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+    "category": "TRIBUTARIO"
+  },
+  {
     "id": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
     "title": "5 iPhone Calendar pro tips to truly organize your life",
     "snippet": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events....",
@@ -292,6 +337,15 @@
     "title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
     "snippet": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente. Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM, la natur...",
     "date": "2026-12-27T12:30:28",
+    "source": "XATAKA",
+    "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+    "category": "TRIBUTARIO"
+  },
+  {
+    "id": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+    "title": "El proyecto que arranca iOS en móviles Android acumula más de 530 copias en GitHub. Todo choca contra un único muro",
+    "snippet": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente. Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM, la natur...",
+    "date": "2026-12-27T12:30:00",
     "source": "XATAKA",
     "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
     "category": "TRIBUTARIO"
@@ -1087,23 +1141,5 @@
     "source": "XATAKA",
     "url": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
     "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
-    "title": "En 2009, un centén segoviano se vendió por 800.000 euros. Ahora es la moneda más cara de toda Europa",
-    "snippet": "Monedas, billetes, medallas… la numismática es para los coleccionistas una aventura que nunca se termina. Pero de entre todas las opciones que ofrece esta categoría de coleccionismo las primeras son las preferidas de los...",
-    "date": "2026-12-25T07:00:29",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=473838",
-    "title": "CMA CGM aplicará recargo por congestión portuaria en Monrovia",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario CMA CGM anunció la implementación de un recargo por congestión portuaria (PCS) para las cargas con\nLa entrada CMA CGM aplicará recargo por congestión portuaria en Monrovia s...",
-    "date": "2026-12-25T01:00:43",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/cma-cgm-aplicara-recargo-por-congestion-portuaria-en-monrovia/",
-    "category": "MERCADO"
   }
 ]
