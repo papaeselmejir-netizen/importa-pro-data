@@ -1,5 +1,68 @@
 [
   {
+    "id": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
+    "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
+    "snippet": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People’s Liberation Army (PLA) garrison compound, with many saying they relished the opportunity to get a rare glimp...",
+    "date": "2027-01-01T07:30:08",
+    "source": "SCMP CHINA",
+    "url": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China....",
+    "date": "2027-01-01T04:10:27",
+    "source": "BBC BIZ",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "category": "MERCADO"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=474865",
+    "title": "Conductor recibe tres años de cárcel por tráfico de personas en Puerto de Rotterdam",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario Un conductor de camión recibió una condena de tres años de prisión efectiva por el tráfico\nLa entrada Conductor recibe tres años de cárcel por tráfico de personas en Puerto ...",
+    "date": "2027-01-01T02:59:49",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/conductor-recibe-tres-anos-de-carcel-por-trafico-de-personas-en-puerto-de-rotterdam/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=474959",
+    "title": "Malasia: Puerto de Tanjung Pelepas realiza primer suministro simultáneo de metanol a portacontenedores",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Tanjung Pelepas (PTP) realizó la primera operación de abastecimiento simultáneo de buques (SIMOPS)\nLa entrada Malasia: Puerto de Tanjung Pelepas realiza primer ...",
+    "date": "2027-01-01T02:30:00",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/malasia-puerto-de-tanjung-pelepas-realiza-primer-suministro-simultaneo-de-metanol-a-portacontenedores/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=474946",
+    "title": "Islas Hébridas: Puerto de Stornoway inaugura enlace RoRo",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Stornoway puso en funcionamiento su nuevo muelle de transbordo rodado (RoRo), con un\nLa entrada Islas Hébridas: Puerto de Stornoway inaugura enlace RoRo se publ...",
+    "date": "2027-01-01T02:00:25",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/islas-hebridas-puerto-de-stornoway-inaugura-enlace-roro/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=474939",
+    "title": "China: Volumen anual de carga del Puerto de Yantai supera los 500 millones de toneladas",
+    "snippet": "Por Redacción PortalPortuario @PortalPortuario El Puerto de Yantai, filial de Shandong Port Group (SPG), celebró un hito al cerrar el\nLa entrada China: Volumen anual de carga del Puerto de Yantai supera los 500 millones ...",
+    "date": "2027-01-01T01:00:24",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/china-volumen-anual-de-carga-del-puerto-de-yantai-supera-los-500-millones-de-toneladas/",
+    "category": "LOGÍSTICA"
+  },
+  {
+    "id": "https://portalportuario.cl/?p=474871",
+    "title": "China extiende suspensión de aranceles a ciertas importaciones canadienses hasta 2028",
+    "snippet": "Por Redacción PortalPortuario/Xinhua @PortalPortuario China extenderá por dos años la suspensión de aranceles adicionales sobre ciertas importaciones canadienses y ampliará\nLa entrada China extiende suspensión de arancel...",
+    "date": "2027-01-01T00:30:37",
+    "source": "PORTAL PORTUARIO",
+    "url": "https://portalportuario.cl/china-extiende-suspension-de-aranceles-a-ciertas-importaciones-canadienses-hasta-2028/",
+    "category": "TRIBUTARIO"
+  },
+  {
     "id": "https://portalportuario.cl/?p=474945",
     "title": "Perú: Policía Nacional incauta 6 toneladas de ají con droga líquida en DP World Callao",
     "snippet": "Por Redacción PortalPortuario /Agencia Europapress @PortalPortuario La Policía de Nacional de Perú (PNP) logró decomisar seis toneladas de productos derivados\nLa entrada Perú: Policía Nacional incauta 6 toneladas de ají ...",
@@ -1285,68 +1348,5 @@
     "source": "XATAKA",
     "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
     "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
-    "title": "Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\"",
-    "snippet": "Hay quienes llegan a los 30 años con una actitud apática, cansados, mientras otros, en su tercera edad, siguen afrontando cada día con curiosidad y ganas de descubrir cosas nuevas. Una diferencia que nos recuerda que la ...",
-    "date": "2026-12-29T16:40:48",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://portalportuario.cl/?p=474374",
-    "title": "España: Puerto de Ceuta firma acuerdo con Endesa para impulsar electrificación de sus operaciones",
-    "snippet": "Por Redacción PortalPortuario @PortalPortuario La empresa energética Endesa y el Puerto de Ceuta (España) firmaron un protocolo de acción para\nLa entrada España: Puerto de Ceuta firma acuerdo con Endesa para impulsar ele...",
-    "date": "2026-12-29T16:30:29",
-    "source": "PORTAL PORTUARIO",
-    "url": "https://portalportuario.cl/espana-puerto-de-ceuta-firma-acuerdo-con-endesa-para-impulsar-electrificacion-de-sus-operaciones/",
-    "category": "LOGÍSTICA"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3202263",
-    "title": "Why nuclear startups are supersizing their small modular reactors",
-    "snippet": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants....",
-    "date": "2026-12-29T16:17:00",
-    "source": "TECHCRUNCH",
-    "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-    "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-    "snippet": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se produjo el 24 y el ...",
-    "date": "2026-12-29T16:13:21",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-    "title": "Madrid ya sueña con una M-55 y ha dado el primer paso para construirse la Autopista Madrileña del Suroeste",
-    "snippet": "Ante la negativa del Gobierno a cerrar la M-50 o construir una M-60 en la Comunidad de Madrid, el Gobierno de la región ha decidido que tendrá que construir por sí misma la M-55. Al menos eso es lo que expresó Natalia Qu...",
-    "date": "2026-12-29T16:10:25",
-    "source": "XATAKA",
-    "url": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-    "category": "TRIBUTARIO"
-  },
-  {
-    "id": "https://techcrunch.com/?p=2942343",
-    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-    "snippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments....",
-    "date": "2026-12-29T16:05:00",
-    "source": "TECHCRUNCH",
-    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "category": "MERCADO"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3203239",
-    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-    "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them s...",
-    "date": "2026-12-29T16:00:00",
-    "source": "TECHCRUNCH",
-    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-    "category": "MERCADO"
   }
 ]
